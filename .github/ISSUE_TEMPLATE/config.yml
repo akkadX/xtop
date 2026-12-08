@@ -1,0 +1,14 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Questions and ideas (Discussions)
+    url: https://github.com/akkadX/xtop/discussions
+    about: Ask a question or share an idea with the community, in Arabic, Kurdish or English.
+  - name: FAQ and help on the website
+    url: https://xtopremote.com/en/faq/
+    about: Short answers about consent, security, download and sessions.
+  - name: Report a security vulnerability
+    url: https://github.com/akkadX/xtop/blob/main/SECURITY.md
+    about: Please report security problems privately, not in a public issue.
+  - name: Contact akkadX by email
+    url: mailto:hi@xtopremote.com
+    about: For private or business questions.

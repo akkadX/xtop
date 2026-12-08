@@ -1,0 +1,57 @@
+name: Translation
+description: Report a wrong or unclear wording, in Arabic, Kurdish or English
+title: "[Translation]: "
+labels: ["translation"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for helping Xtop speak your language well. Native speakers' suggestions are the most valuable.
+        By submitting, you agree that akkadX may use your suggested wording in Xtop and its website.
+  - type: dropdown
+    id: language
+    attributes:
+      label: Language
+      options:
+        - العربية (Arabic)
+        - کوردی (Central Kurdish, Sorani)
+        - English
+        - A new language (write it below)
+    validations:
+      required: true
+  - type: dropdown
+    id: where
+    attributes:
+      label: Where is the text?
+      options:
+        - Windows app
+        - Browser console (app.xtopremote.com)
+        - Website (xtopremote.com)
+        - Installer or update window
+    validations:
+      required: true
+  - type: input
+    id: screen
+    attributes:
+      label: Screen or page
+      placeholder: "e.g. consent window, Settings › Security, download page"
+    validations:
+      required: true
+  - type: textarea
+    id: current
+    attributes:
+      label: Current text
+      description: Copy it exactly. A cropped screenshot is fine, without private data.
+    validations:
+      required: true
+  - type: textarea
+    id: suggested
+    attributes:
+      label: Suggested text
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Why?
+      description: Wrong meaning, unnatural wording, typo, layout or direction problem...

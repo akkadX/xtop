@@ -1,0 +1,41 @@
+name: Feature request
+description: Suggest an idea or an improvement for Xtop
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Ideas are welcome in Arabic, Kurdish or English. Please search existing issues and [Discussions](https://github.com/akkadX/xtop/discussions) first.
+  - type: textarea
+    id: problem
+    attributes:
+      label: What are you trying to do?
+      description: Describe the situation. Who is helping whom, on which devices, and what gets in the way today?
+    validations:
+      required: true
+  - type: textarea
+    id: solution
+    attributes:
+      label: What would you like Xtop to do?
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      options:
+        - Consent and permissions
+        - Session tools (control, files, voice, chat, drawing)
+        - Picture quality and connection
+        - Browser console
+        - Address book and history
+        - Install and updates
+        - Languages and right-to-left layout
+        - New platform (macOS, Linux, Android, iOS)
+        - Other
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Anything else?
+      description: Workarounds you use today, or examples. Never include device numbers or private data.

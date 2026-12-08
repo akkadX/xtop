@@ -1,0 +1,57 @@
+# Security policy
+
+Xtop gives one person access to another person's computer, so we take security reports seriously and we are grateful for them.
+
+## Reporting a vulnerability
+
+**Please do not open a public issue or discussion for a security problem.**
+
+- Email **[hi@xtopremote.com](mailto:hi@xtopremote.com)** with the subject `Security:` followed by a short title.
+- Or use GitHub's private reporting: [Report a vulnerability](https://github.com/akkadX/xtop/security/advisories/new) (if it is enabled for this repository).
+
+Please include:
+
+- the Xtop version (Settings, About) and the Windows version,
+- what an attacker can do and what they need (for example: same network, a known device number, a user who clicks something),
+- steps to reproduce, and a proof of concept if you have one.
+
+Do not include real device numbers, invite codes or other people's data. Do not test against devices you do not own or do not have permission to test.
+
+## What happens next
+
+| Step | Target time |
+|---|---|
+| We confirm we received your report | within 3 working days |
+| First assessment (accepted, need more info, or out of scope) | within 10 working days |
+| Fix released for confirmed high or critical issues | as fast as we can; we keep you informed |
+
+We will credit you in the release notes if you wish. We do not run a paid bug bounty at this time.
+
+## Scope
+
+In scope:
+
+- The Xtop app for Windows from this repository's [Releases](https://github.com/akkadX/xtop/releases) or [xtopremote.com](https://xtopremote.com/en/download)
+- The helper console at [app.xtopremote.com](https://app.xtopremote.com/)
+- The Xtop servers used for connecting and updates (`remote.akkadx.com`, `api.xtopremote.com`, `download.xtopremote.com`)
+- The update mechanism (signed manifests, file verification)
+
+Especially interesting: connecting or controlling without the owner's consent, bypassing permissions chosen in the consent window, reading session content on the server or relay, forging updates, and leaking device numbers or invite codes.
+
+Out of scope:
+
+- Denial of service and volume-based attacks
+- Social engineering of akkadX staff or users
+- Reports from automated scanners without a demonstrated impact
+- The SmartScreen warning: the installer is not yet signed with a Windows code-signing certificate; this is known and on the [roadmap](https://github.com/akkadX/xtop#roadmap)
+
+## Supported versions
+
+Only the latest released version receives security fixes. Installed copies update themselves automatically.
+
+## Known limitations we state openly
+
+- The encryption keys are agreed through the signalling server. A check code shown on both screens, for the two people to compare, is planned but not built yet.
+- The Windows installer is not yet code-signed. Updates are signed (Ed25519) and verified by the app.
+
+More: [Security and privacy](https://xtopremote.com/en/features/security/)

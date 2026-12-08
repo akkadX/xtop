@@ -1,0 +1,63 @@
+Xtop Remote: License for the distributed software (binaries)
+Copyright (c) 2026 akkadX. All rights reserved.
+
+DRAFT: the owner of akkadX should review this text before relying on it.
+
+This license covers the Xtop Remote program files (for example
+XtopRemote-Setup-<version>.exe) published in this repository's Releases and
+on xtopremote.com. It does not cover the source code.
+
+THE SOURCE CODE IS NOT OPEN SOURCE
+Xtop Remote is closed-source software. Its source code is not published in
+this repository or elsewhere, and nothing here grants any right to it. This
+repository contains only documentation, images, issue tracking and release
+files.
+
+1. Permission to use
+   You may download, install and use Xtop Remote free of charge for personal,
+   non-commercial use, on as many of your own devices as you like. You may
+   use it to help family, friends and others, and to receive help.
+
+2. Other use
+   Use inside a business or for paid support is not covered by this free
+   license unless akkadX states otherwise on https://xtopremote.com.
+   For business use, contact hi@xtopremote.com.
+
+3. Redistribution
+   Please share links to the official download pages rather than the file
+   itself: https://github.com/akkadX/xtop/releases or https://xtopremote.com.
+   You may not sell the software, bundle it with other software, or publish
+   modified copies.
+
+4. Restrictions
+   You may not modify, reverse engineer, decompile or disassemble the
+   software, except where applicable law expressly permits it. You may not
+   use the software to access any device without the consent of its owner,
+   or for any unlawful purpose.
+
+5. Privacy
+   How data is handled is described in the privacy policy:
+   https://xtopremote.com/en/privacy
+
+6. Trademarks
+   "Xtop", "Xtop Remote", "akkadX" and their logos belong to akkadX. This
+   license gives no right to use them, other than to refer to the software.
+
+7. No warranty
+   THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+   IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+   FITNESS FOR A PARTICULAR PURPOSE AND NON-INFRINGEMENT.
+
+8. Limitation of liability
+   TO THE EXTENT PERMITTED BY LAW, IN NO EVENT SHALL AKKADX BE LIABLE FOR ANY
+   CLAIM, DAMAGES OR OTHER LIABILITY ARISING FROM, OUT OF OR IN CONNECTION
+   WITH THE SOFTWARE OR ITS USE.
+
+9. Changes
+   akkadX may update these terms for future versions. The terms that came
+   with a version apply to that version.
+
+Third-party components included in the software remain under their own
+licenses.
+
+Contact: hi@xtopremote.com
