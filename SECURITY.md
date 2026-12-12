@@ -33,7 +33,7 @@ In scope:
 
 - The Xtop app for Windows from this repository's [Releases](https://github.com/akkadX/xtop/releases) or [xtopremote.com](https://xtopremote.com/en/download)
 - The helper console at [app.xtopremote.com](https://app.xtopremote.com/)
-- The Xtop servers used for connecting and updates (`remote.akkadx.com`, `api.xtopremote.com`, `download.xtopremote.com`)
+- The Xtop servers used for connecting and updates (`api.xtopremote.com`, `app.xtopremote.com`, `download.xtopremote.com`; versions up to 1.1.2 also use the older name `remote.akkadx.com`)
 - The update mechanism (signed manifests, file verification)
 
 Especially interesting: connecting or controlling without the owner's consent, bypassing permissions chosen in the consent window, reading session content on the server or relay, forging updates, and leaking device numbers or invite codes.
