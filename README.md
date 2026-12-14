@@ -6,6 +6,8 @@
 
 <p>Help family, colleagues and customers on their computers: see the screen, take control, talk, send files.<br>Nothing happens until the person on the other side approves, and they can end it at any moment.</p>
 
+<p><b>Xtop Remote</b> (Arabic: <b>إكس توب</b>, also written اكس توب / اكستوب) · official website: <a href="https://xtopremote.com/en/">xtopremote.com</a></p>
+
 <p>
 <a href="https://github.com/akkadX/xtop/releases/latest"><img src="https://img.shields.io/github/v/release/akkadX/xtop?label=release&color=22D16B&style=flat-square" alt="Latest release"></a>
 <a href="https://github.com/akkadX/xtop/releases"><img src="https://img.shields.io/github/downloads/akkadX/xtop/total?label=downloads&color=F3AC2F&style=flat-square" alt="Downloads from GitHub"></a>
