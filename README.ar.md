@@ -8,6 +8,8 @@
 
 <p>ساعد عائلتك وزملاءك وزبائنك على حواسيبهم: شاهد الشاشة، وتحكّم، وتكلّم، وأرسل الملفات.<br>لا شيء يحدث حتى يوافق الشخص على الطرف الآخر، ويستطيع إنهاء الجلسة في أي لحظة.</p>
 
+<p><b>إكس توب</b> (ويُكتب أيضاً اكس توب أو اكستوب، وبالإنكليزية Xtop Remote) · الموقع الرسمي: <a href="https://xtopremote.com/">xtopremote.com</a></p>
+
 <p>
 <a href="https://github.com/akkadX/xtop/releases/latest"><img src="https://img.shields.io/github/v/release/akkadX/xtop?label=release&color=22D16B&style=flat-square" alt="آخر إصدار"></a>
 <a href="https://github.com/akkadX/xtop/releases"><img src="https://img.shields.io/github/downloads/akkadX/xtop/total?label=downloads&color=F3AC2F&style=flat-square" alt="التنزيلات من GitHub"></a>
