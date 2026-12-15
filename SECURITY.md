@@ -44,7 +44,7 @@ Out of scope:
 - Denial of service and volume-based attacks
 - Social engineering of akkadX staff or users
 - Reports from automated scanners without a demonstrated impact
-- The SmartScreen warning on Windows downloads up to and including 1.1.9: they are not Authenticode-signed; this is known. From the next Windows release, the installer and the app are signed by the publisher "akkadX LLC" (Microsoft Artifact Signing), and a brand-new version may still show a SmartScreen notice in its first days
+- The SmartScreen warning on Windows downloads up to and including 1.1.9: they are not Authenticode-signed; this is known. Since 1.1.10, the installer and the app are signed by the publisher "akkadX LLC" (Microsoft Artifact Signing), and a brand-new version may still show a SmartScreen notice in its first days
 
 ## Supported versions
 
@@ -53,6 +53,6 @@ Only the latest released version receives security fixes. Installed copies updat
 ## Known limitations we state openly
 
 - The encryption keys are agreed through the signalling server. A check code shown on both screens, for the two people to compare, is planned but not built yet.
-- Windows downloads up to and including 1.1.9 are not Authenticode-signed; from the next Windows release, the installer and the app are signed by "akkadX LLC". Updates are signed (Ed25519) and verified by the app on every version.
+- Windows downloads up to and including 1.1.9 are not Authenticode-signed; since 1.1.10, the installer and the app are signed by "akkadX LLC". Updates are signed (Ed25519) and verified by the app on every version.
 
 More: [Security and privacy](https://xtopremote.com/en/features/security/)

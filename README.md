@@ -71,7 +71,7 @@
 | **Consent first** | Every connection arrives as a request that shows the requester's name and where they connect from. Nothing starts until you approve, and you pick the permissions: view only, control, files. Requests you do not answer are declined after 90 seconds. |
 | **Password access, only if you turn it on** | Off by default. The owner can set an access password so a trusted helper connects without waiting for approval, with "remember this device" and a lock after wrong attempts. Optionally it also works at the Windows sign-in screen, and a computer that is off can be woken through another Xtop device on the same network. |
 | **Encrypted between the two devices** | Picture, sound, typing, files and clipboard travel inside WebRTC: picture and sound over SRTP, data over DTLS. When a direct path is not possible, a TURN relay forwards the encrypted packets without being able to read them. |
-| **Signed updates** | Every update manifest is signed with an Ed25519 key held only by the publisher; the app verifies the signature and the file fingerprint before installing, and refuses older versions. From the next Windows release after 1.1.9, the installer and the app are also Authenticode-signed by the publisher "akkadX LLC". |
+| **Signed updates** | Every update manifest is signed with an Ed25519 key held only by the publisher; the app verifies the signature and the file fingerprint before installing, and refuses older versions. Since 1.1.10, the Windows installer and the app are also Authenticode-signed by the publisher "akkadX LLC". |
 | **No account needed** | No sign-up, no subscription, no ads. Your device gets a permanent number; you can also share a one-time invite code instead. An optional account only syncs your settings and address book, end-to-end encrypted. |
 | **Arabic, Kurdish and English** | Built Arabic-first with full right-to-left layout, plus English and Central Kurdish (Sorani). |
 | **Helper console in the browser** | The helper can connect from [app.xtopremote.com](https://app.xtopremote.com/) in Chrome, on a computer or a phone, with nothing to install. |
@@ -84,10 +84,10 @@
 
 | Platform | Status | Download |
 |---|---|---|
-| **Windows 10 and 11** (x64) | Available, version 1.1.9 | [GitHub Releases](https://github.com/akkadX/xtop/releases/latest) · [xtopremote.com](https://xtopremote.com/en/download) |
+| **Windows 10 and 11** (x64) | Available, version 1.1.10 | [GitHub Releases](https://github.com/akkadX/xtop/releases/latest) · [xtopremote.com](https://xtopremote.com/en/download) |
 | **macOS 12 or later** (Apple silicon and Intel) | Available, version 1.1.3 | DMG from [xtopremote.com](https://xtopremote.com/en/download) · [GitHub Releases](https://github.com/akkadX/xtop/releases/tag/v1.1.3) |
-| **Linux** (Ubuntu and Debian, 64-bit) | Available, version 1.1.9 | `.deb` from [xtopremote.com](https://xtopremote.com/en/download) · [GitHub Releases](https://github.com/akkadX/xtop/releases/latest) |
-| **Android 8 or later** | Available, version 1.1.9 | APK from [xtopremote.com](https://xtopremote.com/en/download) · [GitHub Releases](https://github.com/akkadX/xtop/releases/latest) |
+| **Linux** (Ubuntu and Debian, 64-bit) | Available, version 1.1.10 | `.deb` from [xtopremote.com](https://xtopremote.com/en/download) · [GitHub Releases](https://github.com/akkadX/xtop/releases/latest) |
+| **Android 8 or later** | Available, version 1.1.10 | APK from [xtopremote.com](https://xtopremote.com/en/download) · [GitHub Releases](https://github.com/akkadX/xtop/releases/latest) |
 | **Helper console** (browser) | Available | [app.xtopremote.com](https://app.xtopremote.com/) (helper side only) |
 | iPhone and iPad | Coming soon on the App Store | Until then, use the helper console in the phone browser |
 
@@ -97,9 +97,9 @@
 - **Android:** the first time, Android asks you to allow installs from this source.
 - Each Windows release lists the SHA-256 of the installer in `SHA256SUMS.txt`. To check your copy in PowerShell:
   ```powershell
-  Get-FileHash .\XtopRemote-Setup-1.1.9.exe -Algorithm SHA256
+  Get-FileHash .\XtopRemote-Setup-1.1.10.exe -Algorithm SHA256
   ```
-- Version 1.1.9 and earlier Windows downloads are not Authenticode-signed, so SmartScreen may warn the first time. From the next Windows release, the installer and the app are signed by the publisher "akkadX LLC" through Microsoft Artifact Signing, with a certificate Microsoft issues after verifying our identity, so Windows shows our name. Download Xtop only from this repository's Releases or from [xtopremote.com](https://xtopremote.com/en/download), never from a file someone sends you in a chat.
+- Since 1.1.10, the Windows installer and the app are signed by the publisher "akkadX LLC" through Microsoft Artifact Signing, with a certificate Microsoft issues after verifying our identity, so Windows shows our name. Version 1.1.9 and earlier were not Authenticode-signed, so SmartScreen may warn for them. Download Xtop only from this repository's Releases or from [xtopremote.com](https://xtopremote.com/en/download), never from a file someone sends you in a chat.
 
 > [!TIP]
 > Installed copies update themselves automatically, and the app verifies every update's signature before installing it. See what changed in [CHANGELOG.md](https://github.com/akkadX/xtop/blob/main/CHANGELOG.md).
@@ -119,7 +119,7 @@
 - Session content is never stored on our servers: not your screen, sound, clipboard, files, file names or chat.
 - The service keeps only aggregate counts (how many sessions, how long, which features) with no names, device numbers or IP addresses.
 - Session history, address book and thumbnails stay on your own computer.
-- Updates are signed (Ed25519) and verified by the app. From the next Windows release after 1.1.9, the installer and the app are also Authenticode-signed by "akkadX LLC"; 1.1.9 and earlier are not.
+- Updates are signed (Ed25519) and verified by the app. Since 1.1.10, the Windows installer and the app are also Authenticode-signed by "akkadX LLC"; 1.1.9 and earlier were not.
 - What is not built yet, said openly: a check code shown on both screens to confirm the encryption keys.
 
 Read more: [Security and privacy](https://xtopremote.com/en/features/security/) · [Privacy policy](https://xtopremote.com/en/privacy) · [How encryption protects a session](https://xtopremote.com/en/blog/webrtc-encryption-explained/) · [Report a vulnerability](https://github.com/akkadX/xtop/blob/main/SECURITY.md)
@@ -147,7 +147,7 @@ No. The helper can use the browser console at [app.xtopremote.com](https://app.x
 <details>
 <summary><b>Why does Windows show a warning the first time?</b></summary>
 
-Version 1.1.9 and earlier are not Authenticode-signed, so SmartScreen may warn. From the next Windows release, the installer and the app are signed by the publisher "akkadX LLC" with a certificate issued by Microsoft, so Windows shows our name; for a brand-new version SmartScreen may still show a notice in the first days until Windows recognises the file. Updates themselves are signed and verified by the app. You can also compare the file's SHA-256 with `SHA256SUMS.txt` in the release.
+Since 1.1.10, the installer and the app are signed by the publisher "akkadX LLC" with a certificate issued by Microsoft, so Windows shows our name; 1.1.9 and earlier were not Authenticode-signed, so SmartScreen may warn for them. For a brand-new version SmartScreen may still show a notice in the first days until Windows recognises the file. Updates themselves are signed and verified by the app. You can also compare the file's SHA-256 with `SHA256SUMS.txt` in the release.
 </details>
 
 <details>
@@ -165,13 +165,13 @@ No dates we cannot keep. What we are working on:
 - [x] Windows 10 and 11 app
 - [x] Helper console in the browser (computer and phone)
 - [x] Arabic, English and Central Kurdish (Sorani)
-- [x] Versions 1.1.1 to 1.1.9 (see [CHANGELOG.md](https://github.com/akkadX/xtop/blob/main/CHANGELOG.md))
+- [x] Versions 1.1.1 to 1.1.10 (see [CHANGELOG.md](https://github.com/akkadX/xtop/blob/main/CHANGELOG.md))
 - [x] Nearby devices: connect on the same network without internet
 - [x] Password access, optional and off by default
 - [x] macOS 12 or later (Apple silicon and Intel)
 - [x] Linux (control on X11; view only on Wayland at first)
 - [x] Android 8 or later
-- [ ] Windows installer and app signed by "akkadX LLC" (from the next Windows release)
+- [x] Windows installer and app signed by "akkadX LLC" (since 1.1.10)
 - [ ] A check code on both screens to confirm the encryption keys
 - [ ] iPhone and iPad (coming soon on the App Store)
 

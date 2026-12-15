@@ -3,7 +3,20 @@
 All released versions of Xtop Remote. Downloads are on the [Releases page](https://github.com/akkadX/xtop/releases) and at [xtopremote.com](https://xtopremote.com/en/download).
 Installed copies update themselves automatically; every update is signed and verified by the app.
 
-Latest versions: Windows, Linux and Android 1.1.9; macOS 1.1.3.
+Latest versions: Windows, Linux and Android 1.1.10; macOS 1.1.3.
+
+## 1.1.10 (2026-12-15)
+
+Windows, Linux and Android.
+
+- **Full help by default:** when someone helps you, view, control, clipboard and files are on by default; view-only is your choice.
+- **Files both ways:** copy and paste files in either direction without a prompt per file; the idle check now waits 30 minutes, with a 60-second countdown.
+- **Windows administrator prompts:** helpers can click UAC prompts and the secure desktop by default. The installer now installs for all users with the service (or for this user only if the permission is refused); the prompts also show on phones and in the web console, and Settings has "Repair the service".
+- **"No internet" fixed on some PCs:** built-in trusted certificate roots, a DNS fallback, and a clear reason when the connection fails (DNS, blocked, wrong clock, proxy…).
+- **Typing on phones:** tapping a text field no longer pops up the keyboard; a keyboard button and a shortcuts bar (select all, copy, paste, cut, undo, Enter, Tab, Esc, arrows…; Cmd on Mac computers) instead.
+- **Small screens:** no crash at start on small screens (1366×768 at 150 %).
+- **Uninstall window:** card-sized, movable and minimizable, and no longer waits a minute.
+- **Signed by akkadX LLC:** the Windows installer and app are now Authenticode-signed by the publisher "akkadX LLC".
 
 ## 1.1.9 (2026-12-15)
 
