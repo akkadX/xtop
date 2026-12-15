@@ -1,11 +1,117 @@
 # Changelog
 
-All released versions of Xtop for Windows. Downloads are on the [Releases page](https://github.com/akkadX/xtop/releases).
+All released versions of Xtop Remote. Downloads are on the [Releases page](https://github.com/akkadX/xtop/releases) and at [xtopremote.com](https://xtopremote.com/en/download).
 Installed copies update themselves automatically; every update is signed and verified by the app.
 
-## 1.1.1 (coming soon)
+Latest versions: Windows, Linux and Android 1.1.9; macOS 1.1.3.
 
-Will be published here as soon as it is released.
+## 1.1.9 (2026-12-15)
+
+Windows, Linux and Android.
+
+- **Passkeys inside the app:** sign in with the Windows Hello or phone passkey window, without opening a browser.
+- **Manage passkeys:** add and remove passkeys inside the app.
+- **No browser needed:** the privacy policy and links are shown inside the app.
+
+## 1.1.8 (2026-12-15)
+
+Windows, Linux and Android.
+
+- **Comes back by itself:** if the app closes suddenly during a session, it reopens within seconds and continues the same session.
+- **Reconnecting:** after a sudden disconnect, you no longer see "the device is in another session".
+
+## 1.1.7 (2026-12-14)
+
+Windows, Linux and Android.
+
+- **Microphone only during a call:** sharing your screen or being controlled without a voice call never opens the microphone, so the phone's microphone indicator no longer appears.
+
+## 1.1.6 (2026-12-14)
+
+Windows, Linux and Android.
+
+- **Phone:** pinch to zoom starts every time, in both trackpad and touch modes, and after zooming in a tap lands exactly where you see it.
+- **Phone:** a "Reconnect" button on the session-ended screen takes you back to the same device in one tap, and the screen says so when a session ended because you left the app.
+- **Linux:** ordinary windows lying over Xtop's own windows can be clicked and controlled normally.
+
+## 1.1.5 (2026-12-14)
+
+Windows, Linux and Android.
+
+- **Incoming request card:** a request now appears as a small card in the corner of the screen with Accept and Decline, instead of opening the whole app.
+- **Quick password:** set the access password from the home screen, protected by the Windows administrator prompt.
+- **Owner bar:** notices show as a row under the bar instead of covering it, and the window keeps its size and position after a session from a phone.
+- **Linux:** remote typing arrives exactly as typed, Arabic included; works on machines without sound; tray icon fixes.
+
+## 1.1.4 (2026-12-13)
+
+Windows, Linux and Android.
+
+### Nearby devices
+- **On the same network:** a new section on the home screen with a card for each nearby device (system icon, name or model, number) and one click to connect.
+- **Local connection without internet:** the number reaches a device on the same network, with a "local connection" badge and an option to allow local connections.
+- **More reliable discovery:** nearby devices show by default on every system, virtual adapters (WSL, Docker, VPN) are ignored, and the installer adds a firewall rule for the app.
+
+### Sessions
+- **Drag and drop** files onto the session window to send them.
+- **Owner bar:** hidden from the helper's picture, and a "collapse" button shrinks it to a small badge with the timer and a one-click "End".
+- **Requests always reach the owner:** screen sharing, call and recording requests arrive even when the panel is minimised, and are withdrawn after 60 seconds without an answer.
+- **Phone as the helper:** pointer speed and acceleration, scroll speed, the keyboard opens when you tap a text field on the computer, and a full-screen landscape layout.
+- **Online badge:** a clear "online" or "offline" badge on device cards.
+
+### Windows
+- **Clearer dark mode** with distinct layers, readable secondary text and filled secondary buttons.
+- **Start before sign-in** really installs and runs its Windows service, and Settings shows its true state.
+- **Old copies of Xtop** are removed automatically with a small notice; no other program is touched.
+
+## 1.1.3 (2026-12-13)
+
+Windows, macOS, Linux and Android. The latest version for macOS.
+
+### Access
+- **At the Windows sign-in screen:** the option "start Xtop with Windows, even before sign-in" allows password access after a restart, before anyone signs in, with a <kbd>Ctrl</kbd>+<kbd>Alt</kbd>+<kbd>Del</kbd> button.
+- **Wake a computer remotely:** a computer that is off can be started through another online Xtop device on the same network, from the address book.
+
+### Sessions
+- **Phone as the helper:** double tap and drag, two-finger scrolling, an on-screen mouse, sticky <kbd>Ctrl</kbd>, <kbd>Alt</kbd> and <kbd>Win</kbd>, Caps Lock, a shortcut row and drawing tools.
+- **Copy and paste files:** copy on one device with <kbd>Ctrl</kbd>+<kbd>C</kbd> and paste on the other with <kbd>Ctrl</kbd>+<kbd>V</kbd>, with Windows' own progress bar.
+- **Received files folder:** choose it yourself; your choice is remembered.
+- **Pointer:** the helper always sees the mouse pointer during control.
+- **Microphone:** never opened outside a voice call, and computer sound is captured from the speakers only.
+
+### Windows and service
+- **Installer** messages in Xtop's design and your language; a broken copy is repaired instead of failing.
+- **New domain:** xtopremote.com; older copies move to it automatically.
+- **Network check** in plain words: result, delay, estimated speed and path type.
+- **"Lock Windows after the session"** is now off by default and explains exactly what it does.
+- **macOS:** fixed Screen Recording and Accessibility permissions that showed as on but did not work.
+- **Security fixes:** the sign-in screen option is bound to its owner, your files are sent only when you press "Send", and a remembered device can sign in only to the number you typed.
+
+## 1.1.2 (2026-12-08)
+
+Windows, macOS, Linux and Android: the first release for macOS, Linux and Android.
+
+- **Password access (optional, off by default):** the owner sets a password, and a helper who knows it connects without waiting for approval, with "remember this device" and a lock after wrong attempts.
+- **"Request control":** the helper asks for control or files during the session instead of reconnecting.
+- **Extra protection:** the other side cannot click Xtop's own windows on your device (approval, sound, settings).
+- **Notices from the Xtop team** arrive inside the app, with a list and an alert.
+- **Optional account** to sync settings and the address book, end-to-end encrypted.
+- **Special keys** follow the other device's system (Windows, macOS, Linux).
+- **Steadier sessions:** one copy of the app at a time, quiet reconnects after a short drop, and a request is resent once automatically.
+- **Animated start screen** with a short tone; the sound can be turned off in Settings.
+
+## 1.1.1 (2026-12-08)
+
+Windows.
+
+- **Nearby devices:** an encrypted local connection on the same network, even without internet.
+- **New full name:** Xtop Remote in Windows and the installer; the logo stays Xtop.
+- **Picture:** no more frozen picture (the app requests a new frame and restarts capture if it stops), the screen stays awake during a session, and quality modes: Smooth first, Clarity first, Data saver and Auto.
+- **Consent window** shows every permission, and the Allow button says exactly what it grants.
+- **Session panel:** a live timer and a small floating button that sticks to the screen edge; one clear pointer during control.
+- **All settings now work,** including the per-file confirmation, locking Windows after the session, the proxy and the file speed limit.
+- **Stronger protection:** no session without your approval on your device, the device key is encrypted, and misleading names are cleaned.
+- **Uninstall** with a proper window and a repair option.
 
 ## 1.1.0 (2026-12-07)
 

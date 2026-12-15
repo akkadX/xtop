@@ -24,7 +24,7 @@ body:
     attributes:
       label: Where is the text?
       options:
-        - Windows app
+        - Xtop app (Windows, macOS, Linux or Android)
         - Browser console (app.xtopremote.com)
         - Website (xtopremote.com)
         - Installer or update window

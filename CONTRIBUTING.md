@@ -5,7 +5,7 @@ Thank you for wanting to help. Xtop is **closed source**, so this repository doe
 ## Report bugs
 
 1. Search the [existing issues](https://github.com/akkadX/xtop/issues) first.
-2. Open a new [bug report](https://github.com/akkadX/xtop/issues/new?template=bug_report.yml) and fill in the version, Windows version and steps.
+2. Open a new [bug report](https://github.com/akkadX/xtop/issues/new?template=bug_report.yml) and fill in the version, operating system and steps.
 3. Describe the connection path if you know it (direct, relay, the browser console, same network).
 
 **Never include** device numbers, invite codes, names of other people, or screenshots with private data. Crop or blur screenshots before attaching them.

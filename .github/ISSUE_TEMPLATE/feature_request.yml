@@ -32,7 +32,7 @@ body:
         - Address book and history
         - Install and updates
         - Languages and right-to-left layout
-        - New platform (macOS, Linux, Android, iOS)
+        - Platforms (Windows, macOS, Linux, Android, iOS)
         - Other
   - type: textarea
     id: alternatives

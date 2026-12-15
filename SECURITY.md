@@ -11,7 +11,7 @@ Xtop gives one person access to another person's computer, so we take security r
 
 Please include:
 
-- the Xtop version (Settings, About) and the Windows version,
+- the Xtop version (Settings, About) and the operating system and its version,
 - what an attacker can do and what they need (for example: same network, a known device number, a user who clicks something),
 - steps to reproduce, and a proof of concept if you have one.
 
@@ -31,19 +31,20 @@ We will credit you in the release notes if you wish. We do not run a paid bug bo
 
 In scope:
 
-- The Xtop app for Windows from this repository's [Releases](https://github.com/akkadX/xtop/releases) or [xtopremote.com](https://xtopremote.com/en/download)
+- The Xtop apps for Windows, macOS, Linux and Android from this repository's [Releases](https://github.com/akkadX/xtop/releases) or [xtopremote.com](https://xtopremote.com/en/download)
 - The helper console at [app.xtopremote.com](https://app.xtopremote.com/)
 - The Xtop servers used for connecting and updates (`api.xtopremote.com`, `app.xtopremote.com`, `download.xtopremote.com`; versions up to 1.1.2 also use the older name `remote.akkadx.com`)
 - The update mechanism (signed manifests, file verification)
+- Password access, the sign-in screen option and nearby (local network) connections
 
-Especially interesting: connecting or controlling without the owner's consent, bypassing permissions chosen in the consent window, reading session content on the server or relay, forging updates, and leaking device numbers or invite codes.
+Especially interesting: connecting or controlling without the owner's consent (or without the access password when password access is on), bypassing permissions chosen in the consent window, reading session content on the server or relay, forging updates, and leaking device numbers or invite codes.
 
 Out of scope:
 
 - Denial of service and volume-based attacks
 - Social engineering of akkadX staff or users
 - Reports from automated scanners without a demonstrated impact
-- The SmartScreen warning: the installer is not yet signed with a Windows code-signing certificate; this is known and on the [roadmap](https://github.com/akkadX/xtop#roadmap)
+- The SmartScreen warning on Windows downloads up to and including 1.1.9: they are not Authenticode-signed; this is known. From the next Windows release, the installer and the app are signed by the publisher "akkadX LLC" (Microsoft Artifact Signing), and a brand-new version may still show a SmartScreen notice in its first days
 
 ## Supported versions
 
@@ -52,6 +53,6 @@ Only the latest released version receives security fixes. Installed copies updat
 ## Known limitations we state openly
 
 - The encryption keys are agreed through the signalling server. A check code shown on both screens, for the two people to compare, is planned but not built yet.
-- The Windows installer is not yet code-signed. Updates are signed (Ed25519) and verified by the app.
+- Windows downloads up to and including 1.1.9 are not Authenticode-signed; from the next Windows release, the installer and the app are signed by "akkadX LLC". Updates are signed (Ed25519) and verified by the app on every version.
 
 More: [Security and privacy](https://xtopremote.com/en/features/security/)
