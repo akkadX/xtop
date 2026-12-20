@@ -86,7 +86,7 @@
 | النظام | الحالة | التنزيل |
 |---|---|---|
 | **ويندوز 10 و11** (x64) | متوفر، الإصدار 1.1.10 | [إصدارات GitHub](https://github.com/akkadX/xtop/releases/latest) · [xtopremote.com](https://xtopremote.com/download) |
-| **ماك 12 أو أحدث** (Apple silicon وIntel) | متوفر، الإصدار 1.1.3 | ملف DMG من [xtopremote.com](https://xtopremote.com/download) · [إصدارات GitHub](https://github.com/akkadX/xtop/releases/tag/v1.1.3) |
+| **ماك 12 أو أحدث** (Apple silicon وIntel) | متوفر، الإصدار 1.1.10 | ملف DMG من [xtopremote.com](https://xtopremote.com/download) · [إصدارات GitHub](https://github.com/akkadX/xtop/releases/tag/v1.1.10) |
 | **لينكس** (أوبونتو وديبيان، 64 بت) | متوفر، الإصدار 1.1.10 | ملف `.deb` من [xtopremote.com](https://xtopremote.com/download) · [إصدارات GitHub](https://github.com/akkadX/xtop/releases/latest) |
 | **أندرويد 8 أو أحدث** | متوفر، الإصدار 1.1.10 | ملف APK من [xtopremote.com](https://xtopremote.com/download) · [إصدارات GitHub](https://github.com/akkadX/xtop/releases/latest) |
 | **كونسول المساعد** (المتصفح) | متوفر | [app.xtopremote.com](https://app.xtopremote.com/) (لجهة المساعد فقط) |

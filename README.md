@@ -85,7 +85,7 @@
 | Platform | Status | Download |
 |---|---|---|
 | **Windows 10 and 11** (x64) | Available, version 1.1.10 | [GitHub Releases](https://github.com/akkadX/xtop/releases/latest) · [xtopremote.com](https://xtopremote.com/en/download) |
-| **macOS 12 or later** (Apple silicon and Intel) | Available, version 1.1.3 | DMG from [xtopremote.com](https://xtopremote.com/en/download) · [GitHub Releases](https://github.com/akkadX/xtop/releases/tag/v1.1.3) |
+| **macOS 12 or later** (Apple silicon and Intel) | Available, version 1.1.10 | DMG from [xtopremote.com](https://xtopremote.com/en/download) · [GitHub Releases](https://github.com/akkadX/xtop/releases/tag/v1.1.10) |
 | **Linux** (Ubuntu and Debian, 64-bit) | Available, version 1.1.10 | `.deb` from [xtopremote.com](https://xtopremote.com/en/download) · [GitHub Releases](https://github.com/akkadX/xtop/releases/latest) |
 | **Android 8 or later** | Available, version 1.1.10 | APK from [xtopremote.com](https://xtopremote.com/en/download) · [GitHub Releases](https://github.com/akkadX/xtop/releases/latest) |
 | **Helper console** (browser) | Available | [app.xtopremote.com](https://app.xtopremote.com/) (helper side only) |
