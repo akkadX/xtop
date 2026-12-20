@@ -11,7 +11,9 @@
 <p>
 <a href="https://github.com/akkadX/xtop/releases/latest"><img src="https://img.shields.io/github/v/release/akkadX/xtop?label=release&color=22D16B&style=flat-square" alt="Latest release"></a>
 <a href="https://github.com/akkadX/xtop/releases"><img src="https://img.shields.io/github/downloads/akkadX/xtop/total?label=downloads&color=F3AC2F&style=flat-square" alt="Downloads from GitHub"></a>
-<img src="https://img.shields.io/badge/platform-Windows%20%7C%20macOS%20%7C%20Linux%20%7C%20Android-12161F?style=flat-square" alt="Platforms: Windows, macOS, Linux and Android">
+<img src="https://img.shields.io/badge/platform-Windows%20%7C%20macOS%20%7C%20Linux%20%7C%20Android%20%7C%20iOS-12161F?style=flat-square" alt="Platforms: Windows, macOS, Linux, Android and iOS">
+<a href="https://apps.apple.com/app/id6844464162"><img src="https://img.shields.io/badge/App%20Store-iPhone%20%26%20iPad-0C0F17?style=flat-square&logo=apple&logoColor=white" alt="Download on the App Store"></a>
+<a href="https://play.google.com/store/apps/details?id=com.akkadx.remote"><img src="https://img.shields.io/badge/Google%20Play-Android-0C0F17?style=flat-square&logo=googleplay&logoColor=white" alt="Get it on Google Play"></a>
 <a href="https://github.com/akkadX/xtop/blob/main/LICENSE"><img src="https://img.shields.io/badge/license-free%20for%20personal%20use-0C0F17?style=flat-square" alt="License: free for personal use (binaries)"></a>
 <a href="https://xtopremote.com/en/"><img src="https://img.shields.io/badge/website-xtopremote.com-22D16B?style=flat-square" alt="Website"></a>
 </p>
@@ -61,7 +63,7 @@
 <summary><b>Android</b></summary>
 <br>
 <img src="https://raw.githubusercontent.com/akkadX/xtop/main/assets/screenshots/android-preview-ar.png" alt="Android app home screen, Arabic" width="280">
-<br><sub>An early design of the Android app's home screen, in Arabic. The Android app is now available; see <a href="#download">Download</a>.</sub>
+<br><sub>An early design of the Android app's home screen, in Arabic. The Android app is now available on Google Play; see <a href="#download">Download</a>.</sub>
 </details>
 
 ## Why Xtop
@@ -87,14 +89,15 @@
 | **Windows 10 and 11** (x64) | Available, version 1.1.10 | [GitHub Releases](https://github.com/akkadX/xtop/releases/latest) · [xtopremote.com](https://xtopremote.com/en/download) |
 | **macOS 12 or later** (Apple silicon and Intel) | Available, version 1.1.10 | DMG from [xtopremote.com](https://xtopremote.com/en/download) · [GitHub Releases](https://github.com/akkadX/xtop/releases/tag/v1.1.10) |
 | **Linux** (Ubuntu and Debian, 64-bit) | Available, version 1.1.10 | `.deb` from [xtopremote.com](https://xtopremote.com/en/download) · [GitHub Releases](https://github.com/akkadX/xtop/releases/latest) |
-| **Android 8 or later** | Available, version 1.1.10 | APK from [xtopremote.com](https://xtopremote.com/en/download) · [GitHub Releases](https://github.com/akkadX/xtop/releases/latest) |
+| **Android 8 or later** | Available, version 1.1.10 | [Google Play](https://play.google.com/store/apps/details?id=com.akkadx.remote) · APK from [xtopremote.com](https://xtopremote.com/en/download) · [GitHub Releases](https://github.com/akkadX/xtop/releases/latest) |
 | **Helper console** (browser) | Available | [app.xtopremote.com](https://app.xtopremote.com/) (helper side only) |
-| iPhone and iPad | Coming soon on the App Store | Until then, use the helper console in the phone browser |
+| **iPhone and iPad** (iOS 15 or later) | Available | [App Store](https://apps.apple.com/app/id6844464162) |
 
 - **Windows:** one `.exe` that runs straight away; installing to Program Files is an option inside the app.
 - **macOS:** computer sound is not available on Mac at first.
 - **Linux:** sharing with control works in an X11 session; on Wayland it is view only at first.
-- **Android:** the first time, Android asks you to allow installs from this source.
+- **Android:** install from Google Play, or take the APK; the first time, Android asks you to allow installs from this source.
+- **iPhone and iPad:** the app controls a computer that runs Xtop; it cannot be controlled itself. It can share the iPhone screen view-only through the system screen broadcast.
 - Each Windows release lists the SHA-256 of the installer in `SHA256SUMS.txt`. To check your copy in PowerShell:
   ```powershell
   Get-FileHash .\XtopRemote-Setup-1.1.10.exe -Algorithm SHA256
@@ -170,10 +173,10 @@ No dates we cannot keep. What we are working on:
 - [x] Password access, optional and off by default
 - [x] macOS 12 or later (Apple silicon and Intel)
 - [x] Linux (control on X11; view only on Wayland at first)
-- [x] Android 8 or later
+- [x] Android 8 or later (Google Play and APK)
+- [x] iPhone and iPad (App Store)
 - [x] Windows installer and app signed by "akkadX LLC" (since 1.1.10)
 - [ ] A check code on both screens to confirm the encryption keys
-- [ ] iPhone and iPad (coming soon on the App Store)
 
 Follow the [platforms page](https://xtopremote.com/en/platforms/) for updates, or watch this repository's releases.
 

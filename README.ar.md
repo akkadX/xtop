@@ -13,7 +13,9 @@
 <p>
 <a href="https://github.com/akkadX/xtop/releases/latest"><img src="https://img.shields.io/github/v/release/akkadX/xtop?label=release&color=22D16B&style=flat-square" alt="آخر إصدار"></a>
 <a href="https://github.com/akkadX/xtop/releases"><img src="https://img.shields.io/github/downloads/akkadX/xtop/total?label=downloads&color=F3AC2F&style=flat-square" alt="التنزيلات من GitHub"></a>
-<img src="https://img.shields.io/badge/platform-Windows%20%7C%20macOS%20%7C%20Linux%20%7C%20Android-12161F?style=flat-square" alt="الأنظمة: ويندوز وماك ولينكس وأندرويد">
+<img src="https://img.shields.io/badge/platform-Windows%20%7C%20macOS%20%7C%20Linux%20%7C%20Android%20%7C%20iOS-12161F?style=flat-square" alt="الأنظمة: ويندوز وماك ولينكس وأندرويد وiOS">
+<a href="https://apps.apple.com/app/id6844464162"><img src="https://img.shields.io/badge/App%20Store-iPhone%20%26%20iPad-0C0F17?style=flat-square&logo=apple&logoColor=white" alt="حمّله من App Store"></a>
+<a href="https://play.google.com/store/apps/details?id=com.akkadx.remote"><img src="https://img.shields.io/badge/Google%20Play-Android-0C0F17?style=flat-square&logo=googleplay&logoColor=white" alt="حمّله من Google Play"></a>
 <a href="https://github.com/akkadX/xtop/blob/main/LICENSE"><img src="https://img.shields.io/badge/license-free%20for%20personal%20use-0C0F17?style=flat-square" alt="الترخيص: مجاني للاستخدام الشخصي"></a>
 <a href="https://xtopremote.com/"><img src="https://img.shields.io/badge/website-xtopremote.com-22D16B?style=flat-square" alt="الموقع"></a>
 </p>
@@ -62,7 +64,7 @@
 <summary><b>أندرويد</b></summary>
 <br>
 <img src="https://raw.githubusercontent.com/akkadX/xtop/main/assets/screenshots/android-preview-ar.png" alt="الشاشة الرئيسية لتطبيق أندرويد" width="280">
-<br><sub>تصميم مبكر للشاشة الرئيسية في تطبيق أندرويد. التطبيق متوفر الآن؛ راجع <a href="#التنزيل">التنزيل</a>.</sub>
+<br><sub>تصميم مبكر للشاشة الرئيسية في تطبيق أندرويد. التطبيق متوفر الآن على Google Play؛ راجع <a href="#التنزيل">التنزيل</a>.</sub>
 </details>
 
 ## لماذا Xtop
@@ -88,14 +90,15 @@
 | **ويندوز 10 و11** (x64) | متوفر، الإصدار 1.1.10 | [إصدارات GitHub](https://github.com/akkadX/xtop/releases/latest) · [xtopremote.com](https://xtopremote.com/download) |
 | **ماك 12 أو أحدث** (Apple silicon وIntel) | متوفر، الإصدار 1.1.10 | ملف DMG من [xtopremote.com](https://xtopremote.com/download) · [إصدارات GitHub](https://github.com/akkadX/xtop/releases/tag/v1.1.10) |
 | **لينكس** (أوبونتو وديبيان، 64 بت) | متوفر، الإصدار 1.1.10 | ملف `.deb` من [xtopremote.com](https://xtopremote.com/download) · [إصدارات GitHub](https://github.com/akkadX/xtop/releases/latest) |
-| **أندرويد 8 أو أحدث** | متوفر، الإصدار 1.1.10 | ملف APK من [xtopremote.com](https://xtopremote.com/download) · [إصدارات GitHub](https://github.com/akkadX/xtop/releases/latest) |
+| **أندرويد 8 أو أحدث** | متوفر، الإصدار 1.1.10 | [Google Play](https://play.google.com/store/apps/details?id=com.akkadx.remote) · ملف APK من [xtopremote.com](https://xtopremote.com/download) · [إصدارات GitHub](https://github.com/akkadX/xtop/releases/latest) |
 | **كونسول المساعد** (المتصفح) | متوفر | [app.xtopremote.com](https://app.xtopremote.com/) (لجهة المساعد فقط) |
-| آيفون وآيباد | قريباً على App Store | إلى ذلك الحين، استعمل كونسول المساعد في متصفح الهاتف |
+| **آيفون وآيباد** (iOS 15 أو أحدث) | متوفر | [App Store](https://apps.apple.com/app/id6844464162) |
 
 - **ويندوز:** ملف `.exe` واحد يعمل مباشرة؛ والتثبيت في Program Files خيار من داخل التطبيق.
 - **ماك:** صوت الحاسوب غير متاح على ماك في البداية.
 - **لينكس:** المشاركة مع التحكم تعمل في جلسة X11؛ وعلى Wayland تكون للمشاهدة فقط في البداية.
-- **أندرويد:** في أول مرة يطلب منك أندرويد السماح بالتثبيت من هذا المصدر.
+- **أندرويد:** ثبّته من Google Play، أو نزّل ملف APK؛ وفي أول مرة يطلب منك أندرويد السماح بالتثبيت من هذا المصدر.
+- **آيفون وآيباد:** التطبيق يتحكم بحاسوب عليه Xtop، ولا يمكن التحكم به هو. ويستطيع مشاركة شاشة الآيفون للمشاهدة فقط عبر بث الشاشة في النظام.
 - كل إصدار لويندوز يذكر بصمة SHA-256 للبرنامج في ملف `SHA256SUMS.txt`. لتتحقق من نسختك في PowerShell:
   ```powershell
   Get-FileHash .\XtopRemote-Setup-1.1.10.exe -Algorithm SHA256
@@ -171,10 +174,10 @@
 - [x] الوصول بكلمة سر، اختياري ومطفأ افتراضياً
 - [x] ماك 12 أو أحدث (Apple silicon وIntel)
 - [x] لينكس (التحكم على X11؛ ومشاهدة فقط على Wayland في البداية)
-- [x] أندرويد 8 أو أحدث
+- [x] أندرويد 8 أو أحدث (Google Play وملف APK)
+- [x] آيفون وآيباد (App Store)
 - [x] توقيع مثبّت ويندوز والتطبيق باسم «akkadX LLC» (منذ الإصدار 1.1.10)
 - [ ] رمز تحقق على الشاشتين لتأكيد مفاتيح التشفير
-- [ ] آيفون وآيباد (قريباً على App Store)
 
 تابع [صفحة الأنظمة](https://xtopremote.com/platforms/) للتحديثات، أو راقب إصدارات هذا المستودع.
 
