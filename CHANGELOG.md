@@ -3,7 +3,35 @@
 All released versions of Xtop Remote. Downloads are on the [Releases page](https://github.com/akkadX/xtop/releases) and at [xtopremote.com](https://xtopremote.com/en/download).
 Installed copies update themselves automatically; every update is signed and verified by the app.
 
-Latest versions: Windows, Linux and Android 1.1.10; macOS 1.1.3.
+Latest version: 1.1.13.
+
+## 1.1.13 (2026-12-21)
+
+- **Start before sign-in, on by default:** on installs for all users, starting Xtop with Windows before anyone signs in is now on from install, together with the lock screen. You can type the Windows password or PIN remotely; only someone with the access password or a remembered device gets in, and a badge stays on the sign-in screen for the whole session.
+- **Remote desktop to hosted servers:** remote desktop now also connects to hosted Windows servers on the internet, guarded by the certificate check: the certificate's fingerprint is kept on first use, and a change brings a red warning whose main button is "Disconnect".
+- **A bar of real glass on phones:** the "Device · SSH · Remote desktop" bar is now real glass that lifts, magnifies and follows your finger, then settles with a spring.
+
+## 1.1.12 (2026-12-21)
+
+- **New: remote desktop.** Connect to Windows computers on your network and control them from a computer or a phone, in a section of its own, with a Ctrl+Alt+Del button on the phone key bar.
+- **Two sections:** the SSH terminal and remote desktop are now two separate sections, each with its own page.
+- **A stable device number:** your device number no longer changes with updates.
+- **Your language:** the app opens in your device's language (Arabic, English or Central Kurdish), and the servers screen and add form are tidier.
+- **Request window in the middle:** the connection request opens in the exact middle of the screen, so you never miss it.
+- **Countdown inside "Decline":** the request is declined when time runs out, and the time left is a thin bar under the button.
+- **Local network retries:** retrying on the local network opens a fresh connection, and the phone says "Reaching" until the request arrives.
+- **Never lose a request:** if the request window cannot be drawn, a notice appears by the clock.
+- **Windows updates:** updates keep working after switching users, and a failed install shows why.
+
+## 1.1.11 (2026-12-20)
+
+- **New "Servers" section:** SSH with a full terminal on computers and phones. Your server details stay in an encrypted vault on your device and are never sent anywhere.
+- **A new request window:** a red "Decline", and the request closes at once when you decline, when time runs out or when the helper cancels.
+- **"Accept requests" off means off:** no request by device number gets through, not even on the same network or with the password, and the caller sees that requests are paused.
+- **The helper's real name:** shows in the request and the history (the phone's name or model, or "Chrome on Android" from the browser) instead of "localhost".
+- **Password access from a phone** on the same network now works.
+- **Two columns:** the home screen uses two columns on wide and full-screen windows.
+- **Windows start screen:** no longer freezes when the sound device is busy or stuck.
 
 ## 1.1.10 (2026-12-15)
 
