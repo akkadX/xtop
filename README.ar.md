@@ -140,10 +140,10 @@
 
 | النظام | الإصدار | التنزيل |
 |---|---|---|
-| **ويندوز 10 و11** (x64) | 1.1.13 | [**تنزيل لويندوز**](https://download.xtopremote.com/download/latest/windows) · [إصدارات GitHub](https://github.com/akkadX/xtop/releases/latest) |
-| **ماك 12 أو أحدث** (Apple silicon وIntel) | 1.1.13 | [**تنزيل لماك**](https://download.xtopremote.com/download/latest/mac) (DMG) · [إصدارات GitHub](https://github.com/akkadX/xtop/releases/latest) |
-| **لينكس** (أوبونتو وديبيان، 64 بت) | 1.1.13 | [**تنزيل للينكس**](https://download.xtopremote.com/download/latest/linux) (`.deb`) · [إصدارات GitHub](https://github.com/akkadX/xtop/releases/latest) |
-| **أندرويد 8 أو أحدث** | 1.1.13 | [**Google Play**](https://play.google.com/store/apps/details?id=com.akkadx.remote) · [ملف APK](https://download.xtopremote.com/download/latest/android) |
+| **ويندوز 10 و11** (x64) | 1.1.14 | [**تنزيل لويندوز**](https://download.xtopremote.com/download/latest/windows) · [إصدارات GitHub](https://github.com/akkadX/xtop/releases/latest) |
+| **ماك 12 أو أحدث** (Apple silicon وIntel) | 1.1.14 | [**تنزيل لماك**](https://download.xtopremote.com/download/latest/mac) (DMG) · [إصدارات GitHub](https://github.com/akkadX/xtop/releases/latest) |
+| **لينكس** (أوبونتو وديبيان، 64 بت) | 1.1.14 | [**تنزيل للينكس**](https://download.xtopremote.com/download/latest/linux) (`.deb`) · [إصدارات GitHub](https://github.com/akkadX/xtop/releases/latest) |
+| **أندرويد 8 أو أحدث** | 1.1.14 | [**Google Play**](https://play.google.com/store/apps/details?id=com.akkadx.remote) · [ملف APK](https://download.xtopremote.com/download/latest/android) |
 | **آيفون وآيباد** (iOS 15 أو أحدث) | متوفر | [**App Store**](https://apps.apple.com/app/id6844464162) |
 | **كونسول المساعد** (المتصفح) | متوفر | [app.xtopremote.com](https://app.xtopremote.com/) (لجهة المساعد فقط) |
 
@@ -156,13 +156,13 @@
 **تحقّق من ملف ويندوز.** كل إصدار لويندوز يذكر بصمة SHA-256 للبرنامج في ملف `SHA256SUMS.txt`. في PowerShell:
 
 ```powershell
-Get-FileHash .\XtopRemote-Setup-1.1.13.exe -Algorithm SHA256
+Get-FileHash .\XtopRemote-Setup-1.1.14.exe -Algorithm SHA256
 ```
 
-بصمة SHA-256 للملف `XtopRemote-Setup-1.1.13.exe` هي:
+بصمة SHA-256 للملف `XtopRemote-Setup-1.1.14.exe` هي:
 
 ```
-90E18B772CB0A22C3140D088B7491776C2459EEBD41B7AE5A5074B9ED03CD99E
+2051898034FA0A8ECBC0DE2F49774C5739EA9CCDD0BC4AFD765F923EB3E8F363
 ```
 
 منذ الإصدار 1.1.10، مثبّت ويندوز والتطبيق موقّعان باسم الناشر «akkadX LLC» عبر خدمة Microsoft Artifact Signing، بشهادة تصدرها Microsoft بعد التحقق من هويتنا، فيظهر اسمنا في ويندوز. أما الإصدار 1.1.9 وما قبله فغير موقّع بتوقيع Authenticode، لذلك قد يظهر له تحذير SmartScreen. نزّل Xtop فقط من إصدارات هذا المستودع أو من [xtopremote.com](https://xtopremote.com/download)، ولا تقبل ملفاً يرسله لك أحد في محادثة.

@@ -5,6 +5,13 @@ Installed copies update themselves automatically; every update is signed and ver
 
 Latest version: 1.1.13.
 
+## 1.1.14 (2026-12-22)
+
+- Remote desktop on the phone opens in the same session page as a regular session: the same keyboard bar, key pad, typing bar, on-screen mouse, floating button and menu.
+- Fixed remote desktop on Android, which closed the app as soon as you pressed Connect.
+- On iPhone (iOS 26), the Device · SSH · Remote desktop bar is the system's own Liquid Glass control, like the tab bar.
+- The add-computer form explains that remote desktop works on your local network and with internet servers.
+
 ## 1.1.13 (2026-12-21)
 
 - **Start before sign-in, on by default:** on installs for all users, starting Xtop with Windows before anyone signs in is now on from install, together with the lock screen. You can type the Windows password or PIN remotely; only someone with the access password or a remembered device gets in, and a badge stays on the sign-in screen for the whole session.
