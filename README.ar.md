@@ -162,7 +162,7 @@ Get-FileHash .\XtopRemote-Setup-1.1.13.exe -Algorithm SHA256
 بصمة SHA-256 للملف `XtopRemote-Setup-1.1.13.exe` هي:
 
 ```
-<SHA256>
+90E18B772CB0A22C3140D088B7491776C2459EEBD41B7AE5A5074B9ED03CD99E
 ```
 
 منذ الإصدار 1.1.10، مثبّت ويندوز والتطبيق موقّعان باسم الناشر «akkadX LLC» عبر خدمة Microsoft Artifact Signing، بشهادة تصدرها Microsoft بعد التحقق من هويتنا، فيظهر اسمنا في ويندوز. أما الإصدار 1.1.9 وما قبله فغير موقّع بتوقيع Authenticode، لذلك قد يظهر له تحذير SmartScreen. نزّل Xtop فقط من إصدارات هذا المستودع أو من [xtopremote.com](https://xtopremote.com/download)، ولا تقبل ملفاً يرسله لك أحد في محادثة.

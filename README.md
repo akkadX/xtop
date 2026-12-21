@@ -161,7 +161,7 @@ Get-FileHash .\XtopRemote-Setup-1.1.13.exe -Algorithm SHA256
 The SHA-256 of `XtopRemote-Setup-1.1.13.exe` is:
 
 ```
-<SHA256>
+90E18B772CB0A22C3140D088B7491776C2459EEBD41B7AE5A5074B9ED03CD99E
 ```
 
 Since 1.1.10, the Windows installer and the app are signed by the publisher "akkadX LLC" through Microsoft Artifact Signing, with a certificate Microsoft issues after verifying our identity, so Windows shows our name. Version 1.1.9 and earlier were not Authenticode-signed, so SmartScreen may warn for them. Download Xtop only from this repository's Releases or from [xtopremote.com](https://xtopremote.com/en/download), never from a file someone sends you in a chat.
