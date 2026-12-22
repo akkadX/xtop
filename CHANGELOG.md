@@ -3,7 +3,15 @@
 All released versions of Xtop Remote. Downloads are on the [Releases page](https://github.com/akkadX/xtop/releases) and at [xtopremote.com](https://xtopremote.com/en/download).
 Installed copies update themselves automatically; every update is signed and verified by the app.
 
-Latest version: 1.1.13.
+Latest version: 1.1.16.
+
+## 1.1.16 (2026-12-22)
+
+- **Full control in a session:** whoever you let in can use every window, including Xtop's own and apps running as administrator. With the all-users install they can also answer the Windows permission prompt.
+- Without the all-users install, the device owner taps **Allow** once to let Xtop control administrator apps.
+- Redesigned Account and Settings on the phone, with a profile photo (synced end-to-end encrypted).
+- A new About page with the app's journey, and a clearer History grouped by day.
+- On Android the bottom bar is now glass that follows your finger, plus new tips for SSH, RDP and nearby devices.
 
 ## 1.1.15 (2026-12-22)
 
