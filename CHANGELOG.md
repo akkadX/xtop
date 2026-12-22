@@ -3,7 +3,15 @@
 All released versions of Xtop Remote. Downloads are on the [Releases page](https://github.com/akkadX/xtop/releases) and at [xtopremote.com](https://xtopremote.com/en/download).
 Installed copies update themselves automatically; every update is signed and verified by the app.
 
-Latest version: 1.1.16.
+Latest version: 1.1.17.
+
+## 1.1.17 (2026-12-23)
+
+- **A second person in the same session:** while a session runs, a second helper can ask to join. The owner gets a request card, both show in the small window, and each has their own «End». Each helper sees who else is in the session.
+- The caller's profile photo shows on the request window and the small window.
+- Files are on from the first connection, also with the access password.
+- The small window drags anywhere without growing, and can be hidden.
+- Controlling apps run as administrator no longer stops with «You're driving now».
 
 ## 1.1.16 (2026-12-22)
 
