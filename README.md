@@ -140,7 +140,7 @@ Since 1.1.13, on installs for all users, Xtop starts with Windows **from the mom
 | Platform | Version | Download |
 |---|---|---|
 | **Windows 10 and 11** (x64) | 1.1.16 | [**Download for Windows**](https://download.xtopremote.com/download/latest/windows) · [GitHub Releases](https://github.com/akkadX/xtop/releases/latest) |
-| **macOS 12 or later** (Apple silicon and Intel) | 1.1.15 | [**Download for Mac**](https://download.xtopremote.com/download/latest/mac) (DMG) · [GitHub Releases](https://github.com/akkadX/xtop/releases/latest) |
+| **macOS 12 or later** (Apple silicon and Intel) | 1.1.16 | [**Download for Mac**](https://download.xtopremote.com/download/latest/mac) (DMG) · [GitHub Releases](https://github.com/akkadX/xtop/releases/latest) |
 | **Linux** (Ubuntu and Debian, 64-bit) | 1.1.16 | [**Download for Linux**](https://download.xtopremote.com/download/latest/linux) (`.deb`) · [GitHub Releases](https://github.com/akkadX/xtop/releases/latest) |
 | **Android 8 or later** | 1.1.16 | [**Google Play**](https://play.google.com/store/apps/details?id=com.akkadx.remote) · [APK](https://download.xtopremote.com/download/latest/android) |
 | **iPhone and iPad** (iOS 15 or later) | Available | [**App Store**](https://apps.apple.com/app/id6844464162) |
