@@ -5,6 +5,12 @@ Installed copies update themselves automatically; every update is signed and ver
 
 Latest version: 1.1.13.
 
+## 1.1.15 (2026-12-22)
+
+- The SSH and RDP sections keep the same name in every language.
+- The add-computer form explains that RDP works on your local network and with internet servers.
+- Stability and performance improvements.
+
 ## 1.1.14 (2026-12-22)
 
 - Remote desktop on the phone opens in the same session page as a regular session: the same keyboard bar, key pad, typing bar, on-screen mouse, floating button and menu.
