@@ -3,7 +3,14 @@
 All released versions of Xtop Remote. Downloads are on the [Releases page](https://github.com/akkadX/xtop/releases) and at [xtopremote.com](https://xtopremote.com/en/download).
 Installed copies update themselves automatically; every update is signed and verified by the app.
 
-Latest version: 1.1.17.
+Latest version: 1.1.18.
+
+## 1.1.18 (2026-12-23)
+
+- **Windows' «Yes / No» prompt:** the person connected sees it and answers it, from a phone, a computer or the browser. It shows every time it comes up, also when it opens on the second screen. Needs Xtop installed for all users.
+- **Control does not pause:** the owner moving the mouse no longer stops the person helping. On Mac, control now covers Xtop's own windows too. The owner can still pause or end the session from the panel.
+- **The Xtop service:** comes back by itself after every update, and the app starts it if it is stopped.
+- **Session summary:** comes up by itself when a session ends, with a clearer layout.
 
 ## 1.1.17 (2026-12-23)
 
