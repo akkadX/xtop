@@ -3,7 +3,13 @@
 All released versions of Xtop Remote. Downloads are on the [Releases page](https://github.com/akkadX/xtop/releases) and at [xtopremote.com](https://xtopremote.com/en/download).
 Installed copies update themselves automatically; every update is signed and verified by the app.
 
-Latest version: 1.1.18.
+Latest version: 1.1.19.
+
+## 1.1.19 (2026-12-23)
+
+- **«Remember this device»:** it now works on the same network too, on phones and computers. Type the access password once, tick the box, and the next connection opens without it. A choice you saved before the update is used as well.
+- **A single refusal** no longer erases it from your device.
+- **Privacy policy:** the copy inside the app is up to date.
 
 ## 1.1.18 (2026-12-23)
 
