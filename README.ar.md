@@ -87,6 +87,7 @@
 | **سطح المكتب البعيد** | حواسيب ويندوز في شبكتك وسيرفرات ويندوز المستضافة على الإنترنت، من الحاسوب أو الهاتف، مع فحص للشهادة وزر Ctrl+Alt+Del. | [المزيد](#سطح-المكتب-البعيد) |
 | **طرفية SSH** | طرفية كاملة لسيرفراتك، بكلمة مرور أو بمفتاح، في خزنة مشفّرة على جهازك. | [المزيد](#طرفية-ssh) |
 | **قبل تسجيل الدخول** | تصل إلى حاسوبك بعد إعادة التشغيل أو على شاشة القفل، وتكتب كلمة سر ويندوز أو رمز PIN عن بُعد. مفعّل افتراضياً. | [المزيد](#قبل-تسجيل-الدخول-وعلى-شاشة-القفل) |
+| **عدة أجهزة معاً** | على ويندوز وماك ولينكس: جلستان أو أربع جنباً إلى جنب، وجلسة في نافذة وحدها، وملفات تُنسخ أو تُسحب من جهاز بعيد إلى الآخر مباشرة. منذ 1.1.20. | |
 | **مساعدة بالموافقة** | الشاشة والتحكم والصوت والدردشة والملفات والرسم، ولا يبدأ شيء حتى يوافق الطرف الآخر. | [المزيد](#جلسات-المساعدة-بالموافقة) |
 | **رقم لا يتغيّر** | رقم جهاز دائم من 10 خانات لم يعد يتغيّر مع التحديثات، ورموز دعوة لمرة واحدة. | |
 | **بلغتك** | يفتح التطبيق بلغة جهازك: العربية أو الإنكليزية أو الكردية الوسطى (السورانية). | |
@@ -140,10 +141,10 @@
 
 | النظام | الإصدار | التنزيل |
 |---|---|---|
-| **ويندوز 10 و11** (x64) | 1.1.15 | [**تنزيل لويندوز**](https://download.xtopremote.com/download/latest/windows) · [إصدارات GitHub](https://github.com/akkadX/xtop/releases/latest) |
-| **ماك 12 أو أحدث** (Apple silicon وIntel) | 1.1.15 | [**تنزيل لماك**](https://download.xtopremote.com/download/latest/mac) (DMG) · [إصدارات GitHub](https://github.com/akkadX/xtop/releases/latest) |
-| **لينكس** (أوبونتو وديبيان، 64 بت) | 1.1.15 | [**تنزيل للينكس**](https://download.xtopremote.com/download/latest/linux) (`.deb`) · [إصدارات GitHub](https://github.com/akkadX/xtop/releases/latest) |
-| **أندرويد 8 أو أحدث** | 1.1.15 | [**Google Play**](https://play.google.com/store/apps/details?id=com.akkadx.remote) · [ملف APK](https://download.xtopremote.com/download/latest/android) |
+| **ويندوز 10 و11** (x64) | 1.1.20 | [**تنزيل لويندوز**](https://download.xtopremote.com/download/latest/windows) · [إصدارات GitHub](https://github.com/akkadX/xtop/releases/latest) |
+| **ماك 12 أو أحدث** (Apple silicon وIntel) | 1.1.20 | [**تنزيل لماك**](https://download.xtopremote.com/download/latest/mac) (DMG) · [إصدارات GitHub](https://github.com/akkadX/xtop/releases/latest) |
+| **لينكس** (أوبونتو وديبيان، 64 بت) | 1.1.20 | [**تنزيل للينكس**](https://download.xtopremote.com/download/latest/linux) (`.deb`) · [إصدارات GitHub](https://github.com/akkadX/xtop/releases/latest) |
+| **أندرويد 8 أو أحدث** | 1.1.20 | [**Google Play**](https://play.google.com/store/apps/details?id=com.akkadx.remote) · [ملف APK](https://download.xtopremote.com/download/latest/android) |
 | **آيفون وآيباد** (iOS 15 أو أحدث) | متوفر | [**App Store**](https://apps.apple.com/app/id6844464162) |
 | **كونسول المساعد** (المتصفح) | متوفر | [app.xtopremote.com](https://app.xtopremote.com/) (لجهة المساعد فقط) |
 
@@ -156,13 +157,13 @@
 **تحقّق من ملف ويندوز.** كل إصدار لويندوز يذكر بصمة SHA-256 للبرنامج في ملف `SHA256SUMS.txt`. في PowerShell:
 
 ```powershell
-Get-FileHash .\XtopRemote-Setup-1.1.15.exe -Algorithm SHA256
+Get-FileHash .\XtopRemote-Setup-1.1.20.exe -Algorithm SHA256
 ```
 
-بصمة SHA-256 للملف `XtopRemote-Setup-1.1.15.exe` هي:
+بصمة SHA-256 للملف `XtopRemote-Setup-1.1.20.exe` هي:
 
 ```
-4C707B00A603BBA03ABDE68BD4B571AFD757186B4ED876D0F08B8387D0283919
+e9774afa6512f20b56e4de1f6954b7da8f94983c8105d4a4474af7797cb3dc95
 ```
 
 منذ الإصدار 1.1.10، مثبّت ويندوز والتطبيق موقّعان باسم الناشر «akkadX LLC» عبر خدمة Microsoft Artifact Signing، بشهادة تصدرها Microsoft بعد التحقق من هويتنا، فيظهر اسمنا في ويندوز. أما الإصدار 1.1.9 وما قبله فغير موقّع بتوقيع Authenticode، لذلك قد يظهر له تحذير SmartScreen. نزّل Xtop فقط من إصدارات هذا المستودع أو من [xtopremote.com](https://xtopremote.com/download)، ولا تقبل ملفاً يرسله لك أحد في محادثة.

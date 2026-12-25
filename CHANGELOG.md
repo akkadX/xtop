@@ -3,7 +3,14 @@
 All released versions of Xtop Remote. Downloads are on the [Releases page](https://github.com/akkadX/xtop/releases) and at [xtopremote.com](https://xtopremote.com/en/download).
 Installed copies update themselves automatically; every update is signed and verified by the app.
 
-Latest version: 1.1.19.
+Latest version: 1.1.20.
+
+## 1.1.20 (2026-12-24)
+
+- **Several connections at once:** on Windows, Mac and Linux, show two or four sessions side by side in one window. Typing goes only to the selected session, which has a green frame.
+- **A session in a window of its own:** move it to a second screen and it stays connected. Closing that window puts it back in the main one; it does not end the session.
+- **Files straight between two remote computers:** copy a file on one and paste it on the other, or drag it from one picture to the other. The file passes through your computer, and both computers must run 1.1.20 for dragging and allow control and files. Dragging from Linux needs X11; on Wayland, use copy and paste.
+- **Updates go straight to the newest version** instead of one release after another.
 
 ## 1.1.19 (2026-12-23)
 

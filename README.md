@@ -86,6 +86,7 @@
 | **Remote desktop** | Windows computers on your network and hosted Windows servers on the internet, from computer or phone, with a certificate check and Ctrl+Alt+Del. | [More](#remote-desktop) |
 | **SSH terminal** | A full terminal to your servers, with a password or a key, in an encrypted vault on your device. | [More](#ssh-terminal) |
 | **Before sign-in** | Reach your computer after a restart or at the lock screen, and type the Windows password or PIN remotely. On by default. | [More](#before-sign-in-and-at-the-lock-screen) |
+| **Several computers at once** | On Windows, Mac and Linux: two or four sessions side by side, a session in a window of its own, and files copied or dragged from one remote computer straight to another. Since 1.1.20. | |
 | **Help sessions with consent** | Screen, control, voice, chat, files and drawing, and nothing starts until the other person says yes. | [More](#help-sessions-with-consent) |
 | **A number that stays** | A permanent 10-digit device number that no longer changes with updates, plus one-time invite codes. | |
 | **Your language** | Opens in your device's language: Arabic, English or Central Kurdish (Sorani). | |
@@ -139,10 +140,10 @@ Since 1.1.13, on installs for all users, Xtop starts with Windows **from the mom
 
 | Platform | Version | Download |
 |---|---|---|
-| **Windows 10 and 11** (x64) | 1.1.19 | [**Download for Windows**](https://download.xtopremote.com/download/latest/windows) · [GitHub Releases](https://github.com/akkadX/xtop/releases/latest) |
-| **macOS 12 or later** (Apple silicon and Intel) | 1.1.19 | [**Download for Mac**](https://download.xtopremote.com/download/latest/mac) (DMG) · [GitHub Releases](https://github.com/akkadX/xtop/releases/latest) |
-| **Linux** (Ubuntu and Debian, 64-bit) | 1.1.19 | [**Download for Linux**](https://download.xtopremote.com/download/latest/linux) (`.deb`) · [GitHub Releases](https://github.com/akkadX/xtop/releases/latest) |
-| **Android 8 or later** | 1.1.19 | [**Google Play**](https://play.google.com/store/apps/details?id=com.akkadx.remote) · [APK](https://download.xtopremote.com/download/latest/android) |
+| **Windows 10 and 11** (x64) | 1.1.20 | [**Download for Windows**](https://download.xtopremote.com/download/latest/windows) · [GitHub Releases](https://github.com/akkadX/xtop/releases/latest) |
+| **macOS 12 or later** (Apple silicon and Intel) | 1.1.20 | [**Download for Mac**](https://download.xtopremote.com/download/latest/mac) (DMG) · [GitHub Releases](https://github.com/akkadX/xtop/releases/latest) |
+| **Linux** (Ubuntu and Debian, 64-bit) | 1.1.20 | [**Download for Linux**](https://download.xtopremote.com/download/latest/linux) (`.deb`) · [GitHub Releases](https://github.com/akkadX/xtop/releases/latest) |
+| **Android 8 or later** | 1.1.20 | [**Google Play**](https://play.google.com/store/apps/details?id=com.akkadx.remote) · [APK](https://download.xtopremote.com/download/latest/android) |
 | **iPhone and iPad** (iOS 15 or later) | Available | [**App Store**](https://apps.apple.com/app/id6844464162) |
 | **Helper console** (browser) | Available | [app.xtopremote.com](https://app.xtopremote.com/) (helper side only) |
 
@@ -155,13 +156,13 @@ Since 1.1.13, on installs for all users, Xtop starts with Windows **from the mom
 **Check your Windows download.** Each Windows release lists the installer's SHA-256 in `SHA256SUMS.txt`. In PowerShell:
 
 ```powershell
-Get-FileHash .\XtopRemote-Setup-1.1.19.exe -Algorithm SHA256
+Get-FileHash .\XtopRemote-Setup-1.1.20.exe -Algorithm SHA256
 ```
 
-The SHA-256 of `XtopRemote-Setup-1.1.19.exe` is:
+The SHA-256 of `XtopRemote-Setup-1.1.20.exe` is:
 
 ```
-918a6376180afc71c2365ff817a1be8a89001dfbb8b6f3bb364bf8a51182a22b
+e9774afa6512f20b56e4de1f6954b7da8f94983c8105d4a4474af7797cb3dc95
 ```
 
 Since 1.1.10, the Windows installer and the app are signed by the publisher "akkadX LLC" through Microsoft Artifact Signing, with a certificate Microsoft issues after verifying our identity, so Windows shows our name. Version 1.1.9 and earlier were not Authenticode-signed, so SmartScreen may warn for them. Download Xtop only from this repository's Releases or from [xtopremote.com](https://xtopremote.com/en/download), never from a file someone sends you in a chat.
