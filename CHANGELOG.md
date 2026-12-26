@@ -3,7 +3,17 @@
 All released versions of Xtop Remote. Downloads are on the [Releases page](https://github.com/akkadX/xtop/releases) and at [xtopremote.com](https://xtopremote.com/en/download).
 Installed copies update themselves automatically; every update is signed and verified by the app.
 
-Latest version: 1.1.20.
+Latest version: 1.2.0.
+
+## 1.2.0 (2026-12-26)
+
+- **A whole new design** for the computer, the phone and the web page.
+- **One «Servers» page** with all your SSH and RDP connections, with search and a filter.
+- **File manager:** in a session from computer to computer, see both computers side by side and move whole folders (up to 50,000 files or 20 GB). The owner is asked first and can stop it at any time.
+- **An optional second code** from an authenticator app for password access, and a six-digit **check code** on both screens.
+- **Computer information**, **your own shortcuts** in the session menu, and a **report after the session** that stays on your device.
+- **Android phones can show their screen** so someone can help you. The Google Play edition is for viewing only; control of the phone is optional in the APK.
+- **Teams for companies:** a shared, encrypted device list where you choose who sees what. Teams are a paid service; personal use stays free.
 
 ## 1.1.20 (2026-12-24)
 

@@ -2,7 +2,7 @@
 
 <a href="https://xtopremote.com/en/"><img src="https://raw.githubusercontent.com/akkadX/xtop/main/assets/banner.png" alt="Xtop by akkadX: remote help, always with your consent" width="100%"></a>
 
-<h3>Remote support, remote desktop and SSH, in one app. Help sessions start only when you say yes.</h3>
+<h3>Remote support, RDP and SSH, in one app. Help sessions start only when you say yes.</h3>
 
 <p>Help family, colleagues and customers on their computers: see the screen, take control, talk, send files.<br>Open the desktop of your Windows computers and servers, or a terminal to your Linux servers, from a computer or a phone.</p>
 
@@ -33,12 +33,12 @@
 > **The source code of Xtop is not open source** and is not published here. See [LICENSE](https://github.com/akkadX/xtop/blob/main/LICENSE).
 
 > [!TIP]
-> **New in 1.1.13**
-> - **Xtop before sign-in, on by default:** Xtop starts with Windows before anyone signs in and works at the lock screen. Type the Windows password or PIN remotely; only the access password or a remembered device gets in.
-> - **Remote desktop to hosted servers:** on top of your local network, remote desktop now reaches Windows servers on the internet, guarded by the certificate check.
-> - **A bar of real glass on phones:** the «Device · SSH · Desktop» bar is a glass lens that follows your finger.
+> **New in 1.2.0**
+> - **A whole new design** for the computer, the phone and the web page.
+> - **A file manager** between two computers, and whole folders at once.
+> - **One «Servers» page** for SSH and RDP, a check code on both screens, and teams for companies.
 >
-> Full list in [CHANGELOG.md](https://github.com/akkadX/xtop/blob/main/CHANGELOG.md) · [What's new in 1.1.13](https://xtopremote.com/en/blog/xtop-1-1-13-whats-new/)
+> Full list in [CHANGELOG.md](https://github.com/akkadX/xtop/blob/main/CHANGELOG.md) · [What's new in 1.2.0](https://xtopremote.com/en/blog/xtop-1-2-0-whats-new/)
 
 ---
 
@@ -46,7 +46,7 @@
 
 - [Screenshots](#screenshots)
 - [Everything in one app](#everything-in-one-app)
-- [Remote desktop](#remote-desktop)
+- [RDP](#rdp)
 - [SSH terminal](#ssh-terminal)
 - [Before sign-in and at the lock screen](#before-sign-in-and-at-the-lock-screen)
 - [Help sessions with consent](#help-sessions-with-consent)
@@ -73,8 +73,8 @@
 
 <table>
 <tr>
-<td width="33%" align="center"><img src="https://raw.githubusercontent.com/akkadX/xtop/main/assets/screenshots/phone-home-en.png" alt="Xtop on a phone, English: the Device, SSH and Desktop bar at the top" width="240"><br><sub><b>On the phone</b>: Device · SSH · Desktop, one swipe of real glass apart.</sub></td>
-<td width="33%" align="center"><img src="https://raw.githubusercontent.com/akkadX/xtop/main/assets/screenshots/phone-home-ar.png" alt="Xtop on a phone, Arabic: the same bar in a right-to-left layout" width="240"><br><sub><b>Arabic first</b>: full right-to-left layout, plus English and Kurdish (Sorani).</sub></td>
+<td width="33%" align="center"><img src="https://raw.githubusercontent.com/akkadX/xtop/main/assets/screenshots/phone-home-en.png" alt="Xtop on a phone, English: the new home screen" width="240"><br><sub><b>On the phone</b>: devices, servers, history and settings in one bar at the bottom.</sub></td>
+<td width="33%" align="center"><img src="https://raw.githubusercontent.com/akkadX/xtop/main/assets/screenshots/phone-home-ar.png" alt="Xtop on a phone, Arabic: the same screen in a right-to-left layout" width="240"><br><sub><b>Arabic first</b>: full right-to-left layout, plus English and Kurdish (Sorani).</sub></td>
 <td width="33%" align="center"><img src="https://raw.githubusercontent.com/akkadX/xtop/main/assets/screenshots/home-light-en.png" alt="Xtop home screen, light theme, English"><br><sub><b>Light theme</b>: the same app in a light or dark look.</sub></td>
 </tr>
 </table>
@@ -83,18 +83,20 @@
 
 | Feature | What it does | |
 |---|---|---|
-| **Remote desktop** | Windows computers on your network and hosted Windows servers on the internet, from computer or phone, with a certificate check and Ctrl+Alt+Del. | [More](#remote-desktop) |
+| **RDP** | Windows computers on your network and hosted Windows servers on the internet, from computer or phone, with a certificate check and Ctrl+Alt+Del. | [More](#rdp) |
 | **SSH terminal** | A full terminal to your servers, with a password or a key, in an encrypted vault on your device. | [More](#ssh-terminal) |
 | **Before sign-in** | Reach your computer after a restart or at the lock screen, and type the Windows password or PIN remotely. On by default. | [More](#before-sign-in-and-at-the-lock-screen) |
 | **Several computers at once** | On Windows, Mac and Linux: two or four sessions side by side, a session in a window of its own, and files copied or dragged from one remote computer straight to another. Since 1.1.20. | |
+| **File manager** | In a session from computer to computer, both computers side by side, and whole folders at once, once the owner allows it. Since 1.2.0. | |
+| **Teams for companies** | A shared, encrypted device list for your team, where you choose who sees what. A paid service. Since 1.2.0. | |
 | **Help sessions with consent** | Screen, control, voice, chat, files and drawing, and nothing starts until the other person says yes. | [More](#help-sessions-with-consent) |
 | **A number that stays** | A permanent 10-digit device number that no longer changes with updates, plus one-time invite codes. | |
 | **Your language** | Opens in your device's language: Arabic, English or Central Kurdish (Sorani). | |
 | **Every platform** | Windows, macOS, Linux, Android, iPhone and iPad, plus a helper console in the browser. | [Download](#download) |
 
-## Remote desktop
+## RDP
 
-Open the desktop of another Windows computer and work on it as if you were in front of it: the office PC, a computer in the shop, a server in the back room, or a hosted server on the internet. It has a section of its own, apart from help sessions.
+Open the desktop of another Windows computer and work on it as if you were in front of it: the office PC, a computer in the shop, a server in the back room, or a hosted server on the internet. It sits next to your SSH servers on one «Servers» page, apart from help sessions.
 
 - **On your network and on the internet.** Local computers since 1.1.12; hosted Windows servers since 1.1.13.
 - **Add a server once:** address, port (3389 by default), user name and domain if you use one. The password is stored encrypted, or asked on every connection.
@@ -102,7 +104,7 @@ Open the desktop of another Windows computer and work on it as if you were in fr
 - **Certificate check that warns loudly.** On first connection Xtop shows the server certificate's SHA-256 fingerprint and keeps it. If the certificate ever changes, you get a clear red warning whose main button is «Disconnect»; accepting the new one needs your explicit confirmation.
 - **Nothing from your device is passed through:** no drives, no printers, no clipboard, no sound.
 
-The remote computer needs remote desktop turned on (Windows Pro or Windows Server). Details: [Remote desktop and SSH](https://xtopremote.com/en/features/remote-desktop-ssh/).
+The remote computer needs RDP turned on (Windows Pro or Windows Server). Details: [RDP and SSH](https://xtopremote.com/en/features/remote-desktop-ssh/).
 
 ## SSH terminal
 
@@ -140,10 +142,10 @@ Since 1.1.13, on installs for all users, Xtop starts with Windows **from the mom
 
 | Platform | Version | Download |
 |---|---|---|
-| **Windows 10 and 11** (x64) | 1.1.20 | [**Download for Windows**](https://download.xtopremote.com/download/latest/windows) · [GitHub Releases](https://github.com/akkadX/xtop/releases/latest) |
-| **macOS 12 or later** (Apple silicon and Intel) | 1.1.20 | [**Download for Mac**](https://download.xtopremote.com/download/latest/mac) (DMG) · [GitHub Releases](https://github.com/akkadX/xtop/releases/latest) |
-| **Linux** (Ubuntu and Debian, 64-bit) | 1.1.20 | [**Download for Linux**](https://download.xtopremote.com/download/latest/linux) (`.deb`) · [GitHub Releases](https://github.com/akkadX/xtop/releases/latest) |
-| **Android 8 or later** | 1.1.20 | [**Google Play**](https://play.google.com/store/apps/details?id=com.akkadx.remote) · [APK](https://download.xtopremote.com/download/latest/android) |
+| **Windows 10 and 11** (x64) | 1.2.0 | [**Download for Windows**](https://download.xtopremote.com/download/latest/windows) · [GitHub Releases](https://github.com/akkadX/xtop/releases/latest) |
+| **macOS 12 or later** (Apple silicon and Intel) | 1.2.0 | [**Download for Mac**](https://download.xtopremote.com/download/latest/mac) (DMG) · [GitHub Releases](https://github.com/akkadX/xtop/releases/latest) |
+| **Linux** (Ubuntu and Debian, 64-bit) | 1.2.0 | [**Download for Linux**](https://download.xtopremote.com/download/latest/linux) (`.deb`) · [GitHub Releases](https://github.com/akkadX/xtop/releases/latest) |
+| **Android 8 or later** | 1.2.0 | [**Google Play**](https://play.google.com/store/apps/details?id=com.akkadx.remote) · [APK](https://download.xtopremote.com/download/latest/android) |
 | **iPhone and iPad** (iOS 15 or later) | Available | [**App Store**](https://apps.apple.com/app/id6844464162) |
 | **Helper console** (browser) | Available | [app.xtopremote.com](https://app.xtopremote.com/) (helper side only) |
 
@@ -151,18 +153,18 @@ Since 1.1.13, on installs for all users, Xtop starts with Windows **from the mom
 - **macOS:** computer sound is not available on Mac at first.
 - **Linux:** install with `sudo apt install ./xtop-remote_<version>_amd64.deb`. Sharing with control works in an X11 session; on Wayland it is view only at first.
 - **Android:** install from Google Play, or take the APK; the first time, Android asks you to allow installs from this source.
-- **iPhone and iPad:** the app controls a computer that runs Xtop, and opens remote desktop and SSH; it cannot be controlled itself. It can share the iPhone screen view-only through the system screen broadcast.
+- **iPhone and iPad:** the app controls a computer that runs Xtop, and opens RDP and SSH; it cannot be controlled itself. It can share the iPhone screen view-only through the system screen broadcast.
 
 **Check your Windows download.** Each Windows release lists the installer's SHA-256 in `SHA256SUMS.txt`. In PowerShell:
 
 ```powershell
-Get-FileHash .\XtopRemote-Setup-1.1.20.exe -Algorithm SHA256
+Get-FileHash .\XtopRemote-Setup-1.2.0.exe -Algorithm SHA256
 ```
 
-The SHA-256 of `XtopRemote-Setup-1.1.20.exe` is:
+The SHA-256 of `XtopRemote-Setup-1.2.0.exe` is:
 
 ```
-e9774afa6512f20b56e4de1f6954b7da8f94983c8105d4a4474af7797cb3dc95
+3599663c461d0fe07370934a86bc898a2f29c54205788d79b9d625f1c1b98c35
 ```
 
 Since 1.1.10, the Windows installer and the app are signed by the publisher "akkadX LLC" through Microsoft Artifact Signing, with a certificate Microsoft issues after verifying our identity, so Windows shows our name. Version 1.1.9 and earlier were not Authenticode-signed, so SmartScreen may warn for them. Download Xtop only from this repository's Releases or from [xtopremote.com](https://xtopremote.com/en/download), never from a file someone sends you in a chat.
@@ -180,7 +182,7 @@ Since 1.1.10, the Windows installer and the app are signed by the publisher "akk
 
 **Reach your own servers**
 
-1. Open the **Desktop** section for a Windows computer or server, or the **SSH** section for a terminal.
+1. Open the **Servers** page and add an RDP connection for a Windows computer or server, or SSH for a terminal.
 2. **Add the server** once: address, port and user name, and a password or key.
 3. **Connect.** Check the certificate or key fingerprint the first time; from then on Xtop checks it for you.
 
@@ -191,8 +193,8 @@ Since 1.1.10, the Windows installer and the app are signed by the publisher "akk
 
 - **Consent by default.** Nothing starts without the owner's approval, and every permission can be withdrawn during the session. Password access works only for people the owner gave it to.
 - **Before sign-in, guarded.** At the sign-in and lock screen only the access password or a remembered device gets in; a visible badge stays on screen for the whole session.
-- **Your server logins stay with you.** Remote desktop and SSH details live in an encrypted vault on your device and are never sent to Xtop servers.
-- **Certificate and key checks.** Remote desktop certificates and SSH keys are pinned by fingerprint; a change brings a red warning, never a silent connection.
+- **Your server logins stay with you.** RDP and SSH details live in an encrypted vault on your device and are never sent to Xtop servers.
+- **Certificate and key checks.** RDP certificates and SSH keys are pinned by fingerprint; a change brings a red warning, never a silent connection.
 - **Nothing of your session on our servers:** not your screen, sound, clipboard, files, file names or chat.
 - **Counts only.** The service keeps aggregate counts (how many sessions, how long, which features) with no names, device numbers or IP addresses. Session history, address book and thumbnails stay on your own device.
 - **Signed updates.** Every update manifest is signed with an Ed25519 key held only by the publisher; the app verifies the signature and the file fingerprint before installing, and refuses older versions. Since 1.1.10, the Windows installer and the app are also Authenticode-signed by "akkadX LLC".
@@ -209,9 +211,9 @@ No. Every connection reaches you as a request showing who is asking and from whe
 </details>
 
 <details>
-<summary><b>Can I connect to a Windows server with remote desktop?</b></summary>
+<summary><b>Can I connect to a Windows server with RDP?</b></summary>
 
-Yes. The Desktop section connects to Windows computers on your network and, since 1.1.13, to hosted Windows servers on the internet, from a computer or a phone. The remote computer needs remote desktop turned on (Windows Pro or Server). Xtop checks the server's certificate on every connection and warns you clearly if it changes.
+Yes. The Servers page connects to Windows computers on your network and, since 1.1.13, to hosted Windows servers on the internet, from a computer or a phone. The remote computer needs RDP turned on (Windows Pro or Server). Xtop checks the server's certificate on every connection and warns you clearly if it changes.
 </details>
 
 <details>
@@ -221,7 +223,7 @@ Yes. Since 1.1.13, Xtop starts with Windows before sign-in and works at the lock
 </details>
 
 <details>
-<summary><b>Where are my SSH and remote desktop passwords stored?</b></summary>
+<summary><b>Where are my SSH and RDP passwords stored?</b></summary>
 
 In an encrypted vault on your own device only. They are never sent to Xtop servers, never synced with an account and never written to logs. A password you choose not to save is used for that connection only.
 </details>
@@ -269,10 +271,11 @@ No dates we cannot keep. Done so far, and what is next:
 - [x] Password access, with remembered devices and a lock after wrong attempts
 - [x] Windows installer and app signed by "akkadX LLC" (since 1.1.10)
 - [x] SSH terminal with an encrypted vault (1.1.11)
-- [x] Remote desktop to Windows computers (1.1.12) and hosted servers (1.1.13)
+- [x] RDP to Windows computers (1.1.12) and hosted servers (1.1.13)
 - [x] A device number that stays the same across updates (1.1.12)
 - [x] Start before sign-in and lock screen access, on by default (1.1.13)
-- [ ] A check code on both screens to confirm the encryption keys
+- [x] A new design, a file manager with whole folders, and teams for companies (1.2.0)
+- [x] A check code on both screens to confirm the encryption keys (1.2.0)
 
 Follow the [platforms page](https://xtopremote.com/en/platforms/) for updates, or watch this repository's releases.
 
