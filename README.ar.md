@@ -35,6 +35,10 @@
 > **الكود المصدري لـ Xtop ليس مفتوح المصدر** ولا يُنشر هنا. راجع [الترخيص](https://github.com/akkadX/xtop/blob/main/LICENSE).
 
 > [!TIP]
+> **الجديد في 1.2.1**
+> - **التحديث على ويندوز يُثبَّت من أول مرة**، وإذا تعذّر يخبرك البرنامج.
+> - **المكالمة الصوتية متوقفة مؤقتاً على ويندوز** حتى نكمل فحصها.
+>
 > **الجديد في 1.2.0**
 > - **تصميم جديد بالكامل** للحاسوب والهاتف وصفحة الويب.
 > - **مدير ملفات** بين الجهازين، ومجلدات كاملة مرة واحدة.
@@ -131,7 +135,7 @@
 | **الموافقة أولاً** | كل اتصال يصلك كطلب يعرض الاسم الحقيقي للطالب ومن أين يتصل. لا يبدأ شيء حتى توافق، وأنت تختار الصلاحيات: مشاهدة فقط، أو تحكم، أو ملفات. نافذة الطلب تُفتح في منتصف الشاشة، والعدّاد داخل زر «رفض»: الطلب الذي لا تجيب عليه يُرفض. |
 | **الوصول بكلمة سر، فقط إن فعّلته** | يستطيع صاحب الجهاز وضع كلمة سر للوصول حتى يدخل مساعد يثق به دون انتظار الموافقة، مع «تذكّر هذا الجهاز» وقفل بعد المحاولات الخاطئة. ويمكن تشغيل حاسوب مطفأ عبر جهاز Xtop آخر على نفس الشبكة. |
 | **مشفّر بين الجهازين** | الصورة والصوت والكتابة والملفات والحافظة تنتقل داخل WebRTC: الصورة والصوت عبر SRTP، والبيانات عبر DTLS. وإذا تعذّر الاتصال المباشر، يمرّر خادم ترحيل (TURN) الحزم المشفّرة دون أن يستطيع قراءتها. |
-| **أدوات الجلسة** | مكالمة صوتية، ودردشة، وحافظة، ونقل ملفات يكمل بعد انقطاع الاتصال، ونسخ الملفات في جهاز ولصقها في الآخر، وسحب وإفلات، ورسم على الشاشة، وكل الشاشات جنباً إلى جنب، وجلسة ملفات فقط دون عرض الشاشة. |
+| **أدوات الجلسة** | مكالمة صوتية (متوقفة مؤقتاً على ويندوز)، ودردشة، وحافظة، ونقل ملفات يكمل بعد انقطاع الاتصال، ونسخ الملفات في جهاز ولصقها في الآخر، وسحب وإفلات، ورسم على الشاشة، وكل الشاشات جنباً إلى جنب، وجلسة ملفات فقط دون عرض الشاشة. |
 | **نوافذ صلاحيات المدير في ويندوز** | حين يكون Xtop مثبّتاً لكل المستخدمين، يرى المساعد نوافذ UAC والشاشة الآمنة ويضغط عليها، من تطبيق الحاسوب أو الهاتف أو كونسول الويب. |
 | **هاتفك أداةً للمساعدة** | ساعد من هاتف أندرويد أو آيفون أو من متصفح الهاتف: إيماءات، ووضع لوحة اللمس، وتكبير بإصبعين، وزر للكيبورد مع شريط اختصارات، وأدوات رسم. |
 | **كونسول المساعد في المتصفح** | المساعد يتصل من [app.xtopremote.com](https://app.xtopremote.com/) في كروم، من حاسوب أو هاتف، دون تثبيت أي شيء. |
@@ -143,10 +147,10 @@
 
 | النظام | الإصدار | التنزيل |
 |---|---|---|
-| **ويندوز 10 و11** (x64) | 1.2.0 | [**تنزيل لويندوز**](https://download.xtopremote.com/download/latest/windows) · [إصدارات GitHub](https://github.com/akkadX/xtop/releases/latest) |
-| **ماك 12 أو أحدث** (Apple silicon وIntel) | 1.2.0 | [**تنزيل لماك**](https://download.xtopremote.com/download/latest/mac) (DMG) · [إصدارات GitHub](https://github.com/akkadX/xtop/releases/latest) |
-| **لينكس** (أوبونتو وديبيان، 64 بت) | 1.2.0 | [**تنزيل للينكس**](https://download.xtopremote.com/download/latest/linux) (`.deb`) · [إصدارات GitHub](https://github.com/akkadX/xtop/releases/latest) |
-| **أندرويد 8 أو أحدث** | 1.2.0 | [**Google Play**](https://play.google.com/store/apps/details?id=com.akkadx.remote) · [ملف APK](https://download.xtopremote.com/download/latest/android) |
+| **ويندوز 10 و11** (x64) | 1.2.1 | [**تنزيل لويندوز**](https://download.xtopremote.com/download/latest/windows) · [إصدارات GitHub](https://github.com/akkadX/xtop/releases/latest) |
+| **ماك 12 أو أحدث** (Apple silicon وIntel) | 1.2.1 | [**تنزيل لماك**](https://download.xtopremote.com/download/latest/mac) (DMG) · [إصدارات GitHub](https://github.com/akkadX/xtop/releases/latest) |
+| **لينكس** (أوبونتو وديبيان، 64 بت) | 1.2.1 | [**تنزيل للينكس**](https://download.xtopremote.com/download/latest/linux) (`.deb`) · [إصدارات GitHub](https://github.com/akkadX/xtop/releases/latest) |
+| **أندرويد 8 أو أحدث** | 1.2.1 | [**Google Play**](https://play.google.com/store/apps/details?id=com.akkadx.remote) · [ملف APK](https://download.xtopremote.com/download/latest/android) |
 | **آيفون وآيباد** (iOS 15 أو أحدث) | متوفر | [**App Store**](https://apps.apple.com/app/id6844464162) |
 | **كونسول المساعد** (المتصفح) | متوفر | [app.xtopremote.com](https://app.xtopremote.com/) (لجهة المساعد فقط) |
 
@@ -159,13 +163,13 @@
 **تحقّق من ملف ويندوز.** كل إصدار لويندوز يذكر بصمة SHA-256 للبرنامج في ملف `SHA256SUMS.txt`. في PowerShell:
 
 ```powershell
-Get-FileHash .\XtopRemote-Setup-1.2.0.exe -Algorithm SHA256
+Get-FileHash .\XtopRemote-Setup-1.2.1.exe -Algorithm SHA256
 ```
 
-بصمة SHA-256 للملف `XtopRemote-Setup-1.2.0.exe` هي:
+بصمة SHA-256 للملف `XtopRemote-Setup-1.2.1.exe` هي:
 
 ```
-3599663c461d0fe07370934a86bc898a2f29c54205788d79b9d625f1c1b98c35
+729c6e71155f0033152a66521d80ae8b834191b682d4018beab9677bc239d0b1
 ```
 
 منذ الإصدار 1.1.10، مثبّت ويندوز والتطبيق موقّعان باسم الناشر «akkadX LLC» عبر خدمة Microsoft Artifact Signing، بشهادة تصدرها Microsoft بعد التحقق من هويتنا، فيظهر اسمنا في ويندوز. أما الإصدار 1.1.9 وما قبله فغير موقّع بتوقيع Authenticode، لذلك قد يظهر له تحذير SmartScreen. نزّل Xtop فقط من إصدارات هذا المستودع أو من [xtopremote.com](https://xtopremote.com/download)، ولا تقبل ملفاً يرسله لك أحد في محادثة.

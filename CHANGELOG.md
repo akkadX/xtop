@@ -3,7 +3,14 @@
 All released versions of Xtop Remote. Downloads are on the [Releases page](https://github.com/akkadX/xtop/releases) and at [xtopremote.com](https://xtopremote.com/en/download).
 Installed copies update themselves automatically; every update is signed and verified by the app.
 
-Latest version: 1.2.0.
+Latest version: 1.2.1.
+
+## 1.2.1 (2026-12-26)
+
+- **Windows updates install the first time.** On some computers an update came back to the old version again and again. If yours is stuck like that, restart the computer once, then press «Install and restart».
+- **When an update cannot be installed, the app says so** and offers to try again.
+- **After an update the app opens on the home screen.**
+- **Voice calls are paused on Windows** while we finish testing them. The computer's own sound, chat and everything else work as before, and calls between other systems stay.
 
 ## 1.2.0 (2026-12-26)
 

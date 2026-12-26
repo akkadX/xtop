@@ -33,6 +33,10 @@
 > **The source code of Xtop is not open source** and is not published here. See [LICENSE](https://github.com/akkadX/xtop/blob/main/LICENSE).
 
 > [!TIP]
+> **New in 1.2.1**
+> - **Windows updates install the first time**, and the app says so when one cannot.
+> - **Voice calls are paused on Windows** while we finish testing them.
+>
 > **New in 1.2.0**
 > - **A whole new design** for the computer, the phone and the web page.
 > - **A file manager** between two computers, and whole folders at once.
@@ -130,7 +134,7 @@ Since 1.1.13, on installs for all users, Xtop starts with Windows **from the mom
 | **Consent first** | Every connection arrives as a request that shows the requester's real name and where they connect from. Nothing starts until you approve, and you pick the permissions: view only, control, files. The request opens in the middle of the screen, and the countdown sits inside «Decline»: unanswered requests are declined. |
 | **Password access, only if you turn it on** | The owner can set an access password so a trusted helper connects without waiting for approval, with "remember this device" and a lock after wrong attempts. A computer that is off can be woken through another Xtop device on the same network. |
 | **Encrypted between the two devices** | Picture, sound, typing, files and clipboard travel inside WebRTC: picture and sound over SRTP, data over DTLS. When a direct path is not possible, a TURN relay forwards the encrypted packets without being able to read them. |
-| **Session tools** | Voice call, chat, clipboard, file transfer that resumes after a dropped connection, copy files on one device and paste them on the other, drag and drop, drawing on the screen, all monitors side by side, and a files-only session with no screen sharing. |
+| **Session tools** | Voice call (paused for now on Windows), chat, clipboard, file transfer that resumes after a dropped connection, copy files on one device and paste them on the other, drag and drop, drawing on the screen, all monitors side by side, and a files-only session with no screen sharing. |
 | **Windows administrator prompts** | With Xtop installed for all users, the helper can see and click UAC prompts and the secure desktop, from the desktop app, a phone or the web console. |
 | **Your phone as the helper** | Help from an Android phone, an iPhone or the phone browser: gestures, trackpad mode, pinch to zoom, a keyboard button with a shortcuts bar, and drawing tools. |
 | **Helper console in the browser** | The helper can connect from [app.xtopremote.com](https://app.xtopremote.com/) in Chrome, on a computer or a phone, with nothing to install. |
@@ -142,10 +146,10 @@ Since 1.1.13, on installs for all users, Xtop starts with Windows **from the mom
 
 | Platform | Version | Download |
 |---|---|---|
-| **Windows 10 and 11** (x64) | 1.2.0 | [**Download for Windows**](https://download.xtopremote.com/download/latest/windows) · [GitHub Releases](https://github.com/akkadX/xtop/releases/latest) |
-| **macOS 12 or later** (Apple silicon and Intel) | 1.2.0 | [**Download for Mac**](https://download.xtopremote.com/download/latest/mac) (DMG) · [GitHub Releases](https://github.com/akkadX/xtop/releases/latest) |
-| **Linux** (Ubuntu and Debian, 64-bit) | 1.2.0 | [**Download for Linux**](https://download.xtopremote.com/download/latest/linux) (`.deb`) · [GitHub Releases](https://github.com/akkadX/xtop/releases/latest) |
-| **Android 8 or later** | 1.2.0 | [**Google Play**](https://play.google.com/store/apps/details?id=com.akkadx.remote) · [APK](https://download.xtopremote.com/download/latest/android) |
+| **Windows 10 and 11** (x64) | 1.2.1 | [**Download for Windows**](https://download.xtopremote.com/download/latest/windows) · [GitHub Releases](https://github.com/akkadX/xtop/releases/latest) |
+| **macOS 12 or later** (Apple silicon and Intel) | 1.2.1 | [**Download for Mac**](https://download.xtopremote.com/download/latest/mac) (DMG) · [GitHub Releases](https://github.com/akkadX/xtop/releases/latest) |
+| **Linux** (Ubuntu and Debian, 64-bit) | 1.2.1 | [**Download for Linux**](https://download.xtopremote.com/download/latest/linux) (`.deb`) · [GitHub Releases](https://github.com/akkadX/xtop/releases/latest) |
+| **Android 8 or later** | 1.2.1 | [**Google Play**](https://play.google.com/store/apps/details?id=com.akkadx.remote) · [APK](https://download.xtopremote.com/download/latest/android) |
 | **iPhone and iPad** (iOS 15 or later) | Available | [**App Store**](https://apps.apple.com/app/id6844464162) |
 | **Helper console** (browser) | Available | [app.xtopremote.com](https://app.xtopremote.com/) (helper side only) |
 
@@ -158,13 +162,13 @@ Since 1.1.13, on installs for all users, Xtop starts with Windows **from the mom
 **Check your Windows download.** Each Windows release lists the installer's SHA-256 in `SHA256SUMS.txt`. In PowerShell:
 
 ```powershell
-Get-FileHash .\XtopRemote-Setup-1.2.0.exe -Algorithm SHA256
+Get-FileHash .\XtopRemote-Setup-1.2.1.exe -Algorithm SHA256
 ```
 
-The SHA-256 of `XtopRemote-Setup-1.2.0.exe` is:
+The SHA-256 of `XtopRemote-Setup-1.2.1.exe` is:
 
 ```
-3599663c461d0fe07370934a86bc898a2f29c54205788d79b9d625f1c1b98c35
+729c6e71155f0033152a66521d80ae8b834191b682d4018beab9677bc239d0b1
 ```
 
 Since 1.1.10, the Windows installer and the app are signed by the publisher "akkadX LLC" through Microsoft Artifact Signing, with a certificate Microsoft issues after verifying our identity, so Windows shows our name. Version 1.1.9 and earlier were not Authenticode-signed, so SmartScreen may warn for them. Download Xtop only from this repository's Releases or from [xtopremote.com](https://xtopremote.com/en/download), never from a file someone sends you in a chat.
