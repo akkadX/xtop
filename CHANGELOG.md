@@ -3,7 +3,19 @@
 All released versions of Xtop Remote. Downloads are on the [Releases page](https://github.com/akkadX/xtop/releases) and at [xtopremote.com](https://xtopremote.com/en/download).
 Installed copies update themselves automatically; every update is signed and verified by the app.
 
-Latest version: 1.2.1.
+Latest version: 1.2.2.
+
+## 1.2.2 (2026-12-29)
+
+- **On Windows, passwords stay hidden from the helper.** During a session a password you type is black in the helper's picture, even after you press the eye. You still see it as usual, and a password the helper types stays visible to them. It is on by default, in Settings, Privacy. Programs that do not tell the system about their password fields are not covered.
+- **«Hide my screen for now».** A new button on the session panel blacks out your whole screen until you show it again.
+- **Xtop opens during a session.** Open it from its icon on the computer you are helping, and use its home page and settings like any other program.
+- **Seasonal icons.** Xtop dresses up for New Year, Ramadan and Eid, and its usual icon comes back by itself. Phones ask first; it can be turned off in Settings.
+- **A hidden Dock or taskbar comes out** when the helper moves to the edge of the screen.
+- **The helper's name** shows for a moment and no longer sticks to the mouse.
+- **Your own computers appear by themselves.** Computers signed in to the same account show up in your device list.
+- **One stroke on the phone.** Pull the tools button out from the edge, slide on to a tool or a screen with the same finger, and lift to choose it. The keyboard is one of the tools now.
+- **Stuck Windows updates.** If an older version keeps coming back, download this one and open it: it updates the installed copy.
 
 ## 1.2.1 (2026-12-26)
 
